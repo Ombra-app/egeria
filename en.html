@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Egeria · Shade or sun, walk your way</title>
+  <meta name="description" content="Egeria shows the shade of buildings and trees, hour by hour, and guides you on foot along the shadiest streets. In winter, along the sunny ones.">
+  <link rel="canonical" href="https://ombra-app.github.io/egeria/en.html">
+  <link rel="alternate" hreflang="fr" href="https://ombra-app.github.io/egeria/">
+  <link rel="alternate" hreflang="en" href="https://ombra-app.github.io/egeria/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://ombra-app.github.io/egeria/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egeria">
+  <meta property="og:title" content="Egeria · Shade or sun, walk your way">
+  <meta property="og:description" content="Egeria shows the shade of buildings and trees, hour by hour, and guides you on foot along the shadiest streets. In winter, along the sunny ones.">
+  <meta property="og:url" content="https://ombra-app.github.io/egeria/en.html">
+  <meta property="og:image" content="https://ombra-app.github.io/egeria/img/logo-512.png">
+  <meta property="og:locale" content="en_AU">
+  <meta name="theme-color" content="#2E2D3A">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    var racine = document.documentElement;
+    racine.classList.add("js");
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) racine.classList.add("anim");
+  </script>
+</head>
+<body>
+  <header class="haut">
+    <div class="cadre">
+      <nav class="nav" aria-label="Site pages">
+        <a class="marque" href="#home" data-lien="accueil"><img src="img/logo.png" alt="" width="38" height="38"><span>Egeria</span></a>
+        <button type="button" class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="liens"><i></i></button>
+        <div class="liens" id="liens">
+          <a href="#features" data-lien="fonctions">Features</a>
+          <a href="#how-it-works" data-lien="comment-ca-marche">How it works</a>
+          <a href="#architecture" data-lien="architecture">Architecture</a>
+          <a class="langue" id="langue" href="index.html" data-fichier="index.html" lang="fr" hreflang="fr" aria-label="Version française de ce site">Français</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="vue" data-vue="accueil" id="vue-accueil" data-ancre="home" data-autre="accueil" data-titre="Egeria">
+    <div class="heros" id="heros">
+      <div class="heros-scene" aria-hidden="true"><svg id="heros-svg"></svg></div>
+      <div class="cadre heros-texte">
+        <p class="surtitre"><i></i>Walking routes · in the shade or in the sun</p>
+        <h1 class="geant"><span class="l"><span>Shade is just</span></span><span class="l"><span>steps away.</span></span><span class="l craie"><span>So is the sun.</span></span></h1>
+        <p class="chapo monte" style="--i:3">The walking navigator that sees the shade of buildings and trees, hour by hour, and guides you along the coolest streets. In winter, it takes you along the sunny ones.</p>
+        <div class="pilules monte" style="--i:4">
+          <span class="pilule or">Coming soon to the App Store</span>
+          <span class="pilule">Coming soon to Google Play</span>
+        </div>
+      </div>
+      <div class="cadre">
+        <div class="instrument monte" style="--i:5">
+          <div class="cadran"><span class="h" id="heros-heure">11:00 am</span><span class="s" id="heros-hauteur">sun 46° above the horizon</span></div>
+          <input type="range" id="heros-curseur" min="8" max="20" step="0.05" value="8" aria-label="Time of day in the scene">
+          <p class="note-scene">Paris, 15 July. The shade and the blue route are computed live, right here in your browser.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bande saisons2">
+      <div class="cadre deux-saisons">
+        <div>
+          <p class="num" data-r>All year round</p>
+          <h2 class="grand" data-r>In summer, shade.<em>In winter, sun.</em></h2>
+          <p class="texte" data-r>In summer, Egeria looks for shade. Set to In the sun, it does the opposite: the same calculations take you along the sunny streets.</p>
+          <p class="geste" data-r>Drag the diagonal <span aria-hidden="true">↔</span></p>
+        </div>
+        <figure class="saisons" id="saisons" data-r>
+          <img src="img/saison-hiver.jpg" alt="The same café terrace in winter: an espresso, bare trees, a table in the sun." width="936" height="1170">
+          <img class="ete" src="img/saison-ete.jpg" alt="A café terrace in summer: a glass of iced water, plane trees in leaf, a table in the shade." width="936" height="1170">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line id="saisons-trait" x1="0" y1="0" x2="100" y2="100" stroke="#F5BE56" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>
+          <figcaption class="tag haut"><b>Summer</b> · in the shade</figcaption>
+          <span class="tag bas"><b>Winter</b> · in the sun</span>
+          <input type="range" id="saisons-curseur" min="0" max="100" value="50" aria-label="Move from winter to summer">
+        </figure>
+      </div>
+    </div>
+
+    <div class="bande">
+      <div class="cadre vrai avec-duo">
+        <div class="duo" data-r>
+          <figure><div class="tel"><img src="img/cap-en/trajet-plus-court.jpg" alt="Shortest on the map: a straight line, mostly yellow, so in the sun" loading="lazy"></div><figcaption><b>Shortest</b>47% in the shade</figcaption></figure>
+          <figure><div class="tel"><img src="img/cap-en/trajet-ombrage-max.jpg" alt="Shadiest on the map: a detour almost entirely in slate, so in the shade" loading="lazy"></div><figcaption><b>Shadiest</b>86% in the shade</figcaption></figure>
+        </div>
+        <div>
+          <p class="num" data-r>A real route</p>
+          <h2 class="grand" data-r>From&nbsp;47&nbsp;to&nbsp;86% shade.<em>Seven more&nbsp;minutes.</em></h2>
+          <p class="texte" data-r>From the Montparnasse Tower to Saint-Germain-des-Prés, in Paris, on 15 July at 2 pm. Yellow is sun. Slate is shade.</p>
+          <div class="barres" data-r>
+            <div class="barre" style="--v:47"><div class="nom"><b>Shortest</b><span>22 min · 1.7 km</span></div><div class="jauge"><i></i></div><div class="val"><span data-compte="47">47</span>%</div></div>
+            <div class="barre" style="--v:74"><div class="nom"><b>Balanced</b><span>24 min · 1.9 km</span></div><div class="jauge"><i></i></div><div class="val"><span data-compte="74">74</span>%</div></div>
+            <div class="barre" style="--v:86"><div class="nom"><b>Shadiest</b><span>29 min · 2.3 km</span></div><div class="jauge"><i></i></div><div class="val"><span data-compte="86">86</span>%</div></div>
+          </div>
+          <p class="petit" data-r>Share of the route in the shade, as shown in the app.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bande monde">
+      <div class="defile" aria-hidden="true"><div class="rail"><span>France</span><span>Spain</span><span>Austria</span><span>Switzerland</span><span>Netherlands</span><span>Luxembourg</span><span>Wallonia and Brussels</span><span>Germany</span><span>Japan</span><span>France</span><span>Spain</span><span>Austria</span><span>Switzerland</span><span>Netherlands</span><span>Luxembourg</span><span>Wallonia and Brussels</span><span>Germany</span><span>Japan</span></div></div>
+      <div class="cadre monde-texte">
+        <p class="chiffre" data-r><span data-compte="119">119</span></p>
+        <p class="texte" data-r>countries and territories covered: all of France, overseas included, and major cities around the world.</p>
+      </div>
+    </div>
+
+    <div class="bande">
+      <nav class="cadre portes" aria-label="Explore">
+        <a href="#features" data-r><span class="n">01</span><span class="t">Features</span><span class="d">Shade on the map, three routes, turn-by-turn navigation, useful places.</span><span class="f" aria-hidden="true">→</span></a>
+        <a href="#how-it-works" data-r><span class="n">02</span><span class="t">How it works</span><span class="d">The height of every building, the position of the sun, and a little geometry.</span><span class="f" aria-hidden="true">→</span></a>
+        <a href="#architecture" data-r><span class="n">03</span><span class="t">Architecture</span><span class="d">Everything is computed on your phone. Your exact location never leaves it.</span><span class="f" aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+
+    <div class="bande histoire2">
+      <div class="cadre">
+        <p class="num" data-r>The story</p>
+        <blockquote class="citation" data-r>Map apps know how to find the shortest way. None of them could find the coolest.</blockquote>
+        <div class="recit">
+          <div class="portrait" data-r><img src="img/jean-philippe.jpg" alt="Jean-Philippe, creator of Egeria" width="424" height="424"></div>
+          <div>
+            <p data-r>The idea was born in Paris, in the summer of 2026. In the heat, I was walking from one neighbourhood to the next, crossing to the other side of every street to catch a little shade, never knowing whether the next street would be any better.</p>
+            <p data-r>Egeria does exactly that: it shows where the shade of buildings and trees falls, at the time you choose, then guides you along the shadiest streets. And in winter, if you would rather have the sun, it does the opposite.</p>
+            <div class="signature" data-r>Jean-Philippe<span>creator of Egeria</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bande final">
+      <div class="cadre">
+        <img class="logo-final" src="img/logo.png" alt="" width="96" height="96" data-r>
+        <h2 class="geant" data-r>Coming soon.</h2>
+        <div class="pilules" data-r>
+          <span class="pilule or">Coming soon to the App Store</span>
+          <span class="pilule">Coming soon to Google Play</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vue" data-vue="fonctions" id="vue-fonctions" data-ancre="features" data-autre="fonctions" data-titre="Features · Egeria">
+    <div class="cadre">
+      <div class="tete2">
+        <p class="surtitre"><i></i>What Egeria does</p>
+        <h1 class="geant"><span class="l"><span>Features</span></span></h1>
+        <p class="chapo monte" style="--i:2">Eight things Egeria can do, shown on real screenshots of the app.</p>
+      </div>
+    </div>
+    <div class="cadre fonctions2">
+      <div class="liste" id="liste">
+        <article class="fonction ouverte" data-f="01">
+          <button type="button" class="ft" aria-expanded="true" aria-controls="fd-01"><span class="n">01</span><span class="t">Shade on the map</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-01"><div class="fdi">
+            <p class="resume">The shade of buildings and trees, at the time you choose.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap-en/03-carte-1100.jpg" alt="The map of the Marais at 11 am, with the shade on the ground" loading="lazy"></div><div class="tel"><img src="img/cap-en/03-carte-1730.jpg" alt="The same neighbourhood at 5:30 pm" loading="lazy"></div></div>
+            <ul class="points"><li>The grey areas are shade on the ground; buildings are drawn on top.</li><li>Drag the slider: it runs from sunrise to sunset, and the shade follows instantly.</li><li>To plan an outing, pick another day: the slider follows that day's hours of sunlight.</li><li>Under an overcast sky, Egeria draws the shade that buildings and trees would cast if the sun were out: it does not know the weather.</li></ul>
+            <p class="sous">Screenshot: the Marais, 15 July at 11 am, then at 5:30 pm.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="02">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-02"><span class="n">02</span><span class="t">Three routes</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-02"><div class="fdi">
+            <p class="resume">Shortest, Balanced, Shadiest: the choice is yours.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap-en/trajets-montparnasse.jpg" alt="The three routes offered, with their duration, distance and share of shade" loading="lazy"></div><div class="tel"><img src="img/cap-en/trajet-ombrage-max.jpg" alt="The Shadiest route on the map, in two tones: slate in the shade, yellow in the sun" loading="lazy"></div></div>
+            <ul class="points"><li><b>Shortest</b>: the shortest distance, regardless of the sun.</li><li><b>Balanced</b>: accepts a small detour to gain some shade.</li><li><b>Shadiest</b>: goes for shade above all, even if it means a longer walk.</li><li>For each one: duration, distance, share of the route in the shade, climbs and descents, arrival time.</li><li>Each street is computed with the shade as it will be when you walk through it.</li><li>With the map zoomed out, the chosen route turns two-tone: yellow where it is mostly in the sun, slate where it is mostly in the shade.</li></ul>
+            <p class="sous">Screenshot: from the Montparnasse Tower to Saint-Germain-des-Prés, 15 July at 2 pm: the three routes, then Shadiest on the map.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="03">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-03"><span class="n">03</span><span class="t">In the sun</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-03"><div class="fdi">
+            <p class="resume">In winter, Egeria looks for the sunny streets.</p>
+            <div class="caps-m"><div class="tel"><img src="img/cap-en/trajets-au-soleil.jpg" alt="The three routes with the In the sun setting, including Sunniest" loading="lazy"></div></div>
+            <ul class="points"><li><b>In the shade</b>: Balanced and Shadiest look for shade. This is the summer setting.</li><li><b>In the sun</b>: they look for sun, and Shadiest becomes Sunniest. Handy in winter.</li><li>In the example, Shortest is 53% in the sun. Sunniest reaches 77%, for the same duration.</li></ul>
+            <p class="sous">Screenshot: from the Montparnasse Tower to Saint-Germain-des-Prés, 15 July at 2 pm, with the In the sun setting.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="04">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-04"><span class="n">04</span><span class="t">Turn-by-turn navigation</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-04"><div class="fdi">
+            <p class="resume">On screen, by voice, with the phone locked, and on Apple Watch.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap-en/08-guidage-4.jpg" alt="The navigation screen: next turn, distance and share of shade remaining" loading="lazy"></div><div class="tel montre"><img src="img/cap-en/09-montre-4.jpg" alt="The navigation map on Apple Watch" loading="lazy"></div></div>
+            <ul class="points"><li>The next turn in large type with its distance, then the time, distance and share of shade remaining.</li><li>Each turn is announced at 100 m, then at the turn itself. With voice guidance, it is read aloud.</li><li>If you leave the route, Egeria computes a new path from where you are.</li><li>Phone locked: the next turn stays on screen.</li><li>Apple Watch: the watch follows the iPhone's navigation and taps your wrist at each turn.</li><li><span class="premium">Premium</span>Navigation on Shortest is included. On Balanced and Shadiest, it comes with Egeria Premium.</li></ul>
+            <p class="sous">Screenshot: the navigation screen, and the map on Apple Watch.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="05">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-05"><span class="n">05</span><span class="t">Useful places</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-05"><div class="fdi">
+            <p class="resume">Toilets, drinking water, benches, pharmacies, cafés and ten more categories.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap-en/lieux-choix.jpg" alt="The list of place categories to show, with a Premium padlock on toilets, drinking water and benches" loading="lazy"></div><div class="tel"><img src="img/cap-en/arrivee-fiche.jpg" alt="A restaurant&#x27;s details: address, opening hours, phone number" loading="lazy"></div></div>
+            <ul class="points"><li>Fifteen categories to show on the map: toilets, drinking water, bakery, grocery, supermarket, pharmacy, bench, shelter, café and bar, restaurant, museum and gallery, place of worship, station and tram, lift, landmark.</li><li>Tap a place to see its details: name, category, distance, address, opening hours, wheelchair access when known.</li><li>Two buttons: Final destination to go there, Stop to pass by on the way.</li><li>Places come from OpenStreetMap, the collaborative map. Some information may be missing or out of date.</li><li><span class="premium">Premium</span>Toilets, drinking water and benches come with Egeria Premium.</li></ul>
+            <p class="sous">Screenshot: choosing the places to show, then a place's details.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="06">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-06"><span class="n">06</span><span class="t">Walking comfort</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-06"><div class="fdi">
+            <p class="resume">Smooth ground, no stairs, wheelchair or pushchair, less climbing.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap-en/diff-reglages.jpg" alt="The route options" loading="lazy"></div><div class="tel"><img src="img/cap-en/diff-trajet.jpg" alt="A route in Montmartre, with its difficult sections coloured" loading="lazy"></div></div>
+            <ul class="points"><li>Four choices: No constraint, Smooth ground, No stairs or steep slopes, Wheelchair or pushchair.</li><li>Difficult sections are coloured along the route: uneven ground in orange dots, stairs in small purple dashes, steep slopes as a red line.</li><li>Least climbing: Egeria prefers a flat detour to a climb.</li><li>Walking speed: it is used to work out the duration of the route and the time you pass through each street, and so the shade you will find there.</li></ul>
+            <p class="sous">Screenshot: the route options, and the difficult sections coloured along the route.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="07">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-07"><span class="n">07</span><span class="t">Vegetation and seasons</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-07"><div class="fdi">
+            <p class="resume">Woods, hedges and street trees, in leaf or not.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap-en/03-bois-juillet.jpg" alt="The Bois de Vincennes in July" loading="lazy"></div><div class="tel"><img src="img/cap-en/03-bois-janvier.jpg" alt="The Bois de Vincennes in January" loading="lazy"></div></div>
+            <ul class="points"><li>The shade of woods and hedges is drawn like that of buildings.</li><li>Trees that lose their leaves count from 15 April to 10 November. The rest of the year, their shade is drawn paler and is left out of route calculations.</li><li>Conifers cast shade all year round.</li><li>In France: woods and hedges where IGN, the French national mapping institute, has published its laser survey, and street trees in cities that record them, such as Paris.</li></ul>
+            <p class="sous">Screenshot: the Bois de Vincennes, 15 July at 11 am, then 15 January at 1 pm.</p>
+          </div></div>
+        </article>
+        <article class="fonction" data-f="08">
+          <button type="button" class="ft" aria-expanded="false" aria-controls="fd-08"><span class="n">08</span><span class="t">Areas covered</span><span class="plus" aria-hidden="true"></span></button>
+          <div class="fd" id="fd-08"><div class="fdi">
+            <p class="resume">All of France, and major cities around the world.</p>
+            <div class="caps-m"><div class="tel"><img src="img/cap-en/11-zones.jpg" alt="The Areas covered screen of the app" loading="lazy"></div></div>
+            <ul class="points"><li>All of France including overseas, Spain, Austria, Switzerland, the Netherlands, Luxembourg, Wallonia and Brussels, much of Germany, over 180 Japanese municipalities and major cities worldwide: 119 countries and territories in all.</li><li>Measured heights: official building surveys. Heights partly estimated: a building with no known height takes that of its neighbours, so its shadows are approximate.</li><li>Elsewhere, the map shows without shadows or routes.</li><li><a class="lien" href="https://ombra-app.github.io/ombbra-blocs/aide/couverture.html" target="_blank" rel="noopener">View the coverage map</a></li></ul>
+            <p class="sous">Screenshot: the list of areas, in the app's settings.</p>
+          </div></div>
+        </article>
+      </div>
+      <div class="vitrine" id="vitrine" aria-hidden="true"><div class="jeu actif deux" data-f="01"><div class="tel"><img src="img/cap-en/03-carte-1100.jpg" alt="The map of the Marais at 11 am, with the shade on the ground" loading="lazy"></div><div class="tel"><img src="img/cap-en/03-carte-1730.jpg" alt="The same neighbourhood at 5:30 pm" loading="lazy"></div></div><div class="jeu deux" data-f="02"><div class="tel"><img src="img/cap-en/trajets-montparnasse.jpg" alt="The three routes offered, with their duration, distance and share of shade" loading="lazy"></div><div class="tel"><img src="img/cap-en/trajet-ombrage-max.jpg" alt="The Shadiest route on the map, in two tones: slate in the shade, yellow in the sun" loading="lazy"></div></div><div class="jeu" data-f="03"><div class="tel"><img src="img/cap-en/trajets-au-soleil.jpg" alt="The three routes with the In the sun setting, including Sunniest" loading="lazy"></div></div><div class="jeu deux" data-f="04"><div class="tel"><img src="img/cap-en/08-guidage-4.jpg" alt="The navigation screen: next turn, distance and share of shade remaining" loading="lazy"></div><div class="tel montre"><img src="img/cap-en/09-montre-4.jpg" alt="The navigation map on Apple Watch" loading="lazy"></div></div><div class="jeu deux" data-f="05"><div class="tel"><img src="img/cap-en/lieux-choix.jpg" alt="The list of place categories to show, with a Premium padlock on toilets, drinking water and benches" loading="lazy"></div><div class="tel"><img src="img/cap-en/arrivee-fiche.jpg" alt="A restaurant&#x27;s details: address, opening hours, phone number" loading="lazy"></div></div><div class="jeu deux" data-f="06"><div class="tel"><img src="img/cap-en/diff-reglages.jpg" alt="The route options" loading="lazy"></div><div class="tel"><img src="img/cap-en/diff-trajet.jpg" alt="A route in Montmartre, with its difficult sections coloured" loading="lazy"></div></div><div class="jeu deux" data-f="07"><div class="tel"><img src="img/cap-en/03-bois-juillet.jpg" alt="The Bois de Vincennes in July" loading="lazy"></div><div class="tel"><img src="img/cap-en/03-bois-janvier.jpg" alt="The Bois de Vincennes in January" loading="lazy"></div></div><div class="jeu" data-f="08"><div class="tel"><img src="img/cap-en/11-zones.jpg" alt="The Areas covered screen of the app" loading="lazy"></div></div></div>
+    </div>
+    <div class="bande offre2">
+      <div class="cadre">
+        <p class="num" data-r>Free, with a Premium version</p>
+        <h2 class="grand" data-r>Free.<em>Premium, whenever you like.</em></h2>
+        <div class="colonnes">
+          <div data-r><h3>Free for everyone</h3><p>The map, the shade, all three routes, useful places except toilets, drinking water and benches, and navigation on Shortest.</p></div>
+          <div class="or" data-r><h3>Egeria Premium</h3><p>Navigation on Balanced and Shadiest, plus toilets, drinking water and benches, on the map and in search. One purchase, forever, with no subscription and no account to create.</p>
+            <p class="quand">You can go Premium at any time, from within the app.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vue" data-vue="comment-ca-marche" id="vue-comment-ca-marche" data-ancre="how-it-works" data-autre="comment-ca-marche" data-titre="How it works · Egeria">
+    <div class="cadre">
+      <div class="tete2">
+        <p class="surtitre"><i></i>Under the hood</p>
+        <h1 class="geant"><span class="l"><span>How</span></span><span class="l"><span>it works</span></span></h1>
+        <p class="chapo monte" style="--i:2">No magic, just geometry. Egeria knows the height of every building and the exact position of the sun. Everything else is computed on your phone, on the spot, for the time you choose.</p>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre etape">
+        <div>
+          <p class="num" data-r>1 · Shade</p>
+          <h2 class="grand" data-r>A height, a sun,<em>a shadow.</em></h2>
+          <p class="texte" data-r>Egeria knows the height of every building, of woods and hedges, and the size of street trees in cities that record them. From the exact position of the sun, by day and by time, it draws the shadow of each one.</p>
+          <p class="texte" data-r>The lower the sun, the longer the shadow: its length is the height of the building divided by the tangent of the sun's elevation.</p>
+        </div>
+        <div class="schema-ombre" data-r>
+          <p class="equation">d = h / tan(e)</p>
+          <svg class="triangle" viewBox="0 0 470 300" role="img" aria-label="A building of height h, the sun at elevation e, a shadow of length d equal to h divided by the tangent of e"><circle cx="70" cy="18" r="26" fill="#F5BE56" fill-opacity=".18"/><circle cx="70" cy="18" r="10" fill="#F5BE56"/><line class="rayon" pathLength="1" x1="70" y1="18" x2="294.9" y2="250" stroke="#F5BE56" stroke-width="1.4"/><rect x="66" y="100" width="84" height="150" fill="#403E4F" fill-opacity=".5" stroke="#F3EEE4" stroke-opacity=".8"/><line x1="20" y1="250" x2="450" y2="250" stroke="#F3EEE4" stroke-opacity=".3"/><line class="ombre-sol" pathLength="1" x1="150" y1="250" x2="294.9" y2="250" stroke="#17161E" stroke-width="9"/><path d="M248.9,250 A46,46 0 0 1 262.9,216.9" fill="none" stroke="#F5BE56" stroke-width="1.2"/><text x="233" y="238" font-family="Crimson Text, Georgia, serif" font-style="italic" font-weight="600" font-size="21" fill="#F5BE56">e</text><line x1="50" y1="100" x2="50" y2="250" stroke="#B9B4C2"/><text x="28" y="182.0" font-family="Crimson Text, Georgia, serif" font-style="italic" font-weight="600" font-size="24" fill="#F3EEE4">h</text><line x1="150" y1="270" x2="294.9" y2="270" stroke="#B9B4C2"/><text x="216" y="294" font-family="Crimson Text, Georgia, serif" font-style="italic" font-weight="600" font-size="24" fill="#F3EEE4">d</text></svg>
+          <p class="exemple">A <b>20 m</b> building, the sun at <b>46°</b>: a shadow of about <b>19 m</b></p>
+        </div>
+      </div>
+    </div>
+    <div class="bande scene-large" id="bande-ombres">
+      <div class="cadre">
+        <p class="num" data-r>2 · Time</p>
+        <h2 class="grand" data-r>The sun moves,<em>the shade follows.</em></h2>
+        <p class="texte" data-r>Drag the time slider: the sun moves, and the shade follows instantly. Nothing is prepared in advance; everything is computed on the spot.</p>
+      </div>
+      <div class="plateau" data-r id="plateau-ombres">
+        <svg id="ombres-svg" role="img" aria-label="A neighbourhood drawn in wireframe. The sun follows its path across the sky and the shadows of the buildings and trees turn with it."></svg>
+      </div>
+      <div class="cadre">
+        <div class="instrument large">
+          <div class="cadran"><span class="h" id="ombres-heure">11:00 am</span><span class="s">Paris, 15 July · <span id="ombres-hauteur">sun 46° above the horizon</span></span></div>
+          <input type="range" id="ombres-curseur" min="8" max="20" step="0.05" value="11" aria-label="Time of day">
+          <button type="button" class="jouer" id="ombres-jouer">▶ Move the sun</button>
+        </div>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre">
+        <p class="num" data-r>3 · The route</p>
+        <h2 class="grand" data-r>The route runs<em>through the shade.</em></h2>
+        <p class="texte" data-r>Each street gets a cost: its length, made heavier by its share in the sun. Egeria then looks for the cheapest path. It follows the centre line of the streets, looks at both sides and keeps the shadier one: you choose your side.</p>
+        <p class="formule2" data-r>length × (1 + <b>k</b> × share in the sun)</p>
+        <div class="trajet2">
+          <div data-r>
+            <svg id="trajet-svg" role="img" aria-label="The same neighbourhood with two routes: the shortest crosses the square in the sun, the shady route goes round through the streets in the shade."></svg>
+            <div class="instrument large">
+              <div class="cadran"><span class="h" id="trajet-heure">11:00 am</span><span class="s"><span id="trajet-hauteur">sun 46° above the horizon</span></span></div>
+              <input type="range" id="trajet-curseur" min="8" max="20" step="0.05" value="11" aria-label="Departure time">
+            </div>
+          </div>
+          <div>
+            <div class="choix-k" id="trajet-modes" role="group" aria-label="Route shown" data-r>
+              <button type="button" data-mode="court" aria-pressed="false"><span class="k">k = 0</span><span><b>Shortest</b>The sun does not count.</span></button>
+              <button type="button" data-mode="equilibre" aria-pressed="false"><span class="k">k = 1</span><span><b>Balanced</b>A street in the sun counts double.</span></button>
+              <button type="button" data-mode="ombre" aria-pressed="true"><span class="k">k = 4</span><span><b>Shadiest</b>A street in the sun counts five times.</span></button>
+            </div>
+            <p class="petit" data-r>Pick a mode, change the time: the blue route is recalculated. The dotted line is the shortest route, for comparison.</p>
+            <p class="petit" data-r>A 100 m street half in the sun weighs 100 m, 150 m or 300 m depending on the mode.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre vrai sans-tel">
+        <div>
+          <p class="num" data-r>A real route</p>
+          <h2 class="grand" data-r>From&nbsp;47&nbsp;to&nbsp;86% shade.<em>Seven more&nbsp;minutes.</em></h2>
+          <p class="texte" data-r>From the Montparnasse Tower to Saint-Germain-des-Prés, in Paris, on 15 July at 2 pm.</p>
+        </div>
+        <div>
+          <div class="barres" data-r>
+            <div class="barre" style="--v:47"><div class="nom"><b>Shortest</b><span>22 min · 1.7 km</span></div><div class="jauge"><i></i></div><div class="val"><span data-compte="47">47</span>%</div></div>
+            <div class="barre" style="--v:74"><div class="nom"><b>Balanced</b><span>24 min · 1.9 km</span></div><div class="jauge"><i></i></div><div class="val"><span data-compte="74">74</span>%</div></div>
+            <div class="barre" style="--v:86"><div class="nom"><b>Shadiest</b><span>29 min · 2.3 km</span></div><div class="jauge"><i></i></div><div class="val"><span data-compte="86">86</span>%</div></div>
+          </div>
+          <p class="petit" data-r>Share of the route in the shade, as shown in the app.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre">
+        <p class="num" data-r>4 · On the way</p>
+        <h2 class="grand" data-r>And while<em>you walk.</em></h2>
+        <div class="rangs">
+          <div data-r><span class="n">01</span><h3>The shade to come</h3><p>On a 40-minute walk, the sun has time to move. Egeria computes each street with the shade as it will be when you get there.</p></div>
+          <div data-r><span class="n">02</span><h3>Every two minutes</h3><p>Egeria recalculates from where you are. If a clearly shadier path appears, it offers it to you.</p></div>
+          <div data-r><span class="n">03</span><h3>Trees follow the seasons</h3><p>Trees that lose their leaves count from 15 April to 10 November. Conifers cast shade all year round.</p></div>
+          <div data-r><span class="n">04</span><h3>In winter, the opposite</h3><p>Set to In the sun, Egeria looks for the sunny streets, and Shadiest becomes Sunniest.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vue" data-vue="architecture" id="vue-architecture" data-ancre="architecture" data-autre="architecture" data-titre="Architecture · Egeria">
+    <div class="cadre">
+      <div class="tete2">
+        <p class="surtitre"><i></i>What runs, and where</p>
+        <h1 class="geant"><span class="l"><span>Architecture</span></span></h1>
+        <p class="chapo monte" style="--i:2">Egeria computes everything on your phone. Its servers only hand out files: they compute nothing, and your exact location never reaches them.</p>
+      </div>
+    </div>
+    <div class="cadre">
+      <div class="chaine" data-r>
+        <div class="maillon"><span class="t">1 · Sources</span><h3>Open data</h3><p>Building heights, woods, hedges and trees, terrain, streets, paths and places.</p></div>
+        <div class="maillon"><span class="t">2 · Preparation</span><h3>Split into blocks</h3><p>In advance: each area is split into blocks about 2.2 km across.</p></div>
+        <div class="maillon"><span class="t">3 · Storage</span><h3>Files, in France</h3><p>With a French hosting provider, in Paris. No computing, no accounts.</p></div>
+        <div class="maillon tel3"><span class="t">4 · Your phone</span><h3>All the computing</h3><p>Position of the sun, shade, the three routes, navigation and rerouting. Blocks are kept in cache.</p></div>
+      </div>
+      <p class="echange2" data-r><span>The phone asks for the blocks of the area on screen.</span><span>Storage replies with files. Nothing else travels.</span></p>
+    </div>
+    <div class="bande">
+      <div class="cadre">
+        <h2 class="grand tres" data-r>Your exact location<em>never leaves your phone.</em></h2>
+        <div class="rangs trois-col">
+          <div data-r><span class="n">01</span><h3>Computed on the phone</h3><p>Shade and routes depend on no computing server. Nothing is prepared in advance: everything is computed on the spot, for the time you choose.</p></div>
+          <div data-r><span class="n">02</span><h3>Maps in small pieces</h3><p>When you look at a neighbourhood, Egeria downloads only that neighbourhood, then keeps it on the phone.</p></div>
+          <div data-r><span class="n">03</span><h3>Offline, wherever you have been</h3><p>A place you have already visited then works offline. You need a connection to discover a neighbourhood, not to come back to it.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre">
+        <p class="num" data-r>Privacy</p>
+        <h2 class="grand" data-r>What goes<em>over the Internet.</em></h2>
+        <p class="texte" data-r>No account, no sign-up, no ads, no analytics. Here is everything that leaves the phone. The details are in the <a class="lien" href="https://ombra-app.github.io/ombbra-blocs/confidentialite.html" target="_blank" rel="noopener">privacy policy</a> (in French).</p>
+        <div class="sorties2">
+          <div data-r><h3>The names of the map blocks for the area on screen</h3><p>A French hosting provider, in Paris. As with any web page, it sees the IP address of the connection and the name of the file requested. Egeria adds no identifier.</p></div>
+          <div data-r><h3>The text of an address search</h3><p>On iPhone, Apple's maps service, built into the phone. On Android, the service of IGN, the French national mapping institute, with the area on screen rounded to about two kilometres.</p></div>
+          <div data-r><h3>The base map</h3><p>On iPhone, Apple Maps. On Android, OpenFreeMap, which sees the area requested.</p></div>
+          <div class="rien" data-r><h3>Your exact location, your routes, your saved addresses</h3><p>No one. They stay on the phone.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre">
+        <p class="num" data-r>Measured</p>
+        <h2 class="grand" data-r>A few figures.</h2>
+        <div class="chiffres">
+          <div data-r><p class="c"><span data-compte="119">119</span></p><p>countries and territories covered, including all of France, overseas included.</p><small>App list of 8 November 2026</small></div>
+          <div data-r><p class="c"><span data-compte="284352">284,352</span></p><p>blocks for the buildings, streets and places of mainland France: 5.80 GB.</p><small>Built on 11 October 2026</small></div>
+          <div data-r><p class="c"><span data-compte="101072">101,072</span></p><p>blocks for the vegetation of mainland France, woods, forests and hedges: 8.08 GB.</p><small>Built on 18 and 19 October 2026</small></div>
+          <div data-r><p class="c">0.005°</p><p>at most between the sun's direction and that of the reference library pvlib; 0.25° on its elevation, right at the horizon.</p><small>Checked hour by hour over three days</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="bande">
+      <div class="cadre">
+        <p class="num" data-r>Open data</p>
+        <h2 class="grand" data-r>Where the data<em>comes from.</em></h2>
+        <p class="texte" data-r>Egeria relies on public data, published under open licences by those who produce it.</p>
+        <div class="sources2" data-r>
+          <div class="src2"><h3>Buildings</h3><table><tr><td>France, including overseas</td><td>IGN, BD TOPO</td></tr><tr><td>Spain</td><td>Dirección General del Catastro, cadastres of Bizkaia, Gipuzkoa, Álava and Navarre</td></tr><tr><td>Portugal</td><td>Direção-Geral do Território, laser survey</td></tr><tr><td>Germany</td><td>Geodata services of the Länder</td></tr><tr><td>Austria</td><td>BEV, Bundesamt für Eich- und Vermessungswesen</td></tr><tr><td>Switzerland and Liechtenstein</td><td>Federal Office of Topography swisstopo</td></tr><tr><td>Belgium</td><td>Service public de Wallonie; paradigm.brussels, UrbIS</td></tr><tr><td>Netherlands</td><td>3DBAG, TU Delft and 3DGI</td></tr><tr><td>Luxembourg</td><td>Administration du cadastre et de la topographie</td></tr><tr><td>United States</td><td>Open data from Philadelphia, San Francisco, New York and Washington</td></tr><tr><td>Japan</td><td>PROJECT PLATEAU; Pacific Spatial Solutions</td></tr><tr><td>Australia</td><td>City of Melbourne</td></tr><tr><td>Elsewhere</td><td>Overture Maps Foundation</td></tr></table></div>
+          <div class="pile">
+            <div class="src2"><h3>Trees, woods and hedges</h3><table><tr><td>France</td><td>IGN, BD TOPO and LiDAR HD</td></tr></table></div>
+            <div class="src2"><h3>Terrain</h3><table><tr><td>France, including overseas</td><td>IGN, RGE ALTI</td></tr><tr><td>Spain</td><td>Instituto Geográfico Nacional</td></tr></table></div>
+            <div class="src2"><h3>Streets, paths and places</h3><table><tr><td>Everywhere</td><td>© OpenStreetMap contributors, ODbL licence</td></tr></table></div>
+            <div class="src2"><h3>Base map and search</h3><table><tr><td>iPhone</td><td>Apple Maps</td></tr><tr><td>Android</td><td>OpenFreeMap © OpenMapTiles, OpenStreetMap data; addresses: IGN Géoplateforme</td></tr></table></div>
+          </div>
+        </div>
+        <p class="mention">All these data have been transformed by Egeria: split into blocks, heights computed or estimated, shadows and routes computed on your phone.</p>
+        <details class="mentions">
+          <summary>All credits and licences</summary>
+          <div class="corps"><div><h4>Buildings</h4><dl><dt>France, including overseas</dt><dd>IGN, BD TOPO, Licence Ouverte 2.0.</dd><dt>Spain</dt><dd>Dirección General del Catastro (CC BY 4.0).<br>© Bizkaiko Foru Aldundia, Diputación Foral de Bizkaia (CC BY 3.0 ES, data of 1 October 2026).<br>b5m Gipuzkoa; Diputación Foral de Álava; Gobierno de Navarra (CC BY 4.0).</dd><dt>Portugal</dt><dd>Direção-Geral do Território, lidar survey (CC BY 4.0).</dd><dt>Germany</dt><dd>Berlin: Geoportal Berlin (dl-de/zero-2-0).<br>Hamburg: Freie und Hansestadt Hamburg, LGV (dl-de/by-2-0).<br>Lower Saxony: © GeoBasis-DE/LGLN 2026 (CC BY 4.0).<br>North Rhine-Westphalia: Geobasis NRW (dl-de/zero-2-0).<br>Bavaria: Bayerische Vermessungsverwaltung, www.geodaten.bayern.de (CC BY 4.0).<br>Rhineland-Palatinate: © GeoBasis-DE / LVermGeoRP 2026, dl-de/by-2-0, www.lvermgeo.rlp.de.<br>Brandenburg: © GeoBasis-DE/LGB 2026 (dl-de/by-2-0).<br>Baden-Württemberg: Datengrundlage: LGL, www.lgl-bw.de (dl-de/by-2-0).<br>Saxony: GeoSN, Landesamt für Geobasisinformation Sachsen (dl-de/by-2-0).<br>Hesse: Geobasisdaten © Hessische Verwaltung für Bodenmanagement und Geoinformation (dl-de/zero-2-0).<br>Saxony-Anhalt: © GeoBasis-DE / LVermGeo ST, 2026.<br>Mecklenburg-Western Pomerania: © GeoBasis-DE/M-V 2026 (CC BY 4.0).<br>Schleswig-Holstein: © GeoBasis-DE/LVermGeo SH (CC BY 4.0).<br>Bremen: Landesamt GeoInformation Bremen (CC BY 4.0).<br>Data transformed by Egeria.</dd><dt>Austria</dt><dd>BEV, Bundesamt für Eich- und Vermessungswesen (CC BY 4.0).</dd><dt>Switzerland and Liechtenstein</dt><dd>Source: Federal Office of Topography swisstopo, swissBUILDINGS3D 3.0.</dd><dt>Belgium</dt><dd>Service public de Wallonie (SPW), INSPIRE, Bâtiments 3D LoD1 2013-2014 en Wallonie (CC BY 4.0, data modified).<br>paradigm.brussels, UrbIS (CC0).</dd><dt>Netherlands</dt><dd>3DBAG by 3D geoinformation research group (TU Delft) and 3DGI (CC BY 4.0).</dd><dt>Luxembourg</dt><dd>Administration du cadastre et de la topographie, 3D buildings 2023 (CC0).</dd><dt>United States</dt><dd>City of Philadelphia; DataSF, City and County of San Francisco.<br>NYC Open Data, Building Footprints; Open Data DC, DC GIS (CC BY 4.0).</dd><dt>Japan</dt><dd>(c) Pacific Spatial Solutions, inc. 2023 CC-BY (FLATEAU).<br>Original building data are from PROJECT PLATEAU.<br>出典：国土交通省 PLATEAU, data transformed by Egeria.</dd><dt>Australia</dt><dd>City of Melbourne (CC BY 4.0).</dd><dt>Elsewhere, and around measured cities</dt><dd>Overture Maps Foundation, overturemaps.org (ODbL), which combines: © OpenStreetMap contributors (ODbL), Esri Community Maps (CC BY 4.0), Microsoft Global ML Building Footprints (ODbL), Google Open Buildings (CC BY 4.0), USGS 3DEP, Qian Shi et al. (CC BY 4.0) and the Spanish IGN (BTN 2024, CC BY 4.0).</dd></dl></div><div><h4>Trees, woods and hedges</h4><dl><dt>France</dt><dd>IGN, BD TOPO and LiDAR HD, Licence Ouverte 2.0.</dd></dl></div><div><h4>Terrain</h4><dl><dt>France, including overseas</dt><dd>IGN, RGE ALTI, Licence Ouverte 2.0.</dd><dt>Spain</dt><dd>Instituto Geográfico Nacional, CC BY 4.0 ign.es.</dd></dl></div><div><h4>Streets, paths and places</h4><dl><dt>Everywhere</dt><dd>© OpenStreetMap contributors, ODbL licence.</dd></dl></div><div><h4>Base map and search</h4><dl><dt>Map and addresses</dt><dd>Apple Maps, whose credits appear on the map.</dd><dt>Base map</dt><dd>OpenFreeMap © OpenMapTiles, data from OpenStreetMap.</dd><dt>Addresses</dt><dd>IGN Géoplateforme.</dd></dl></div></div>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer>
+    <div class="code" aria-hidden="true">
+      <div class="ligne"><span>let distance = hauteur / tan(elevation * .pi / 180)</span><span>let est = -distance * sin(a)</span><span>let nord = -distance * cos(a)</span><span>+ longueur * reglages.facteur(attributs) * (1 + k * defavorable)</span><span>static func enveloppeConvexe(_ points: [CGPoint]) -&gt; [CGPoint] {</span><span>let distance = hauteur / tan(elevation * .pi / 180)</span><span>let est = -distance * sin(a)</span><span>let nord = -distance * cos(a)</span><span>+ longueur * reglages.facteur(attributs) * (1 + k * defavorable)</span><span>static func enveloppeConvexe(_ points: [CGPoint]) -&gt; [CGPoint] {</span></div>
+      <div class="ligne"><span>let soleil = k == 0 ? 0 : fractionSoleil(courant, suivant, longueur, type, marche[courant])</span><span>let defavorable = k == 0 ? 0 : (veutLeSoleil ? 1 - soleil : soleil)</span><span>while bas.count &gt;= 2, croix(bas[bas.count - 2], bas[bas.count - 1], q) &lt;= 0 { bas.removeLast() }</span><span>+ longueur * reglages.facteur(attributs) * (1 + k * defavorable)</span><span>let soleil = k == 0 ? 0 : fractionSoleil(courant, suivant, longueur, type, marche[courant])</span><span>let defavorable = k == 0 ? 0 : (veutLeSoleil ? 1 - soleil : soleil)</span><span>while bas.count &gt;= 2, croix(bas[bas.count - 2], bas[bas.count - 1], q) &lt;= 0 { bas.removeLast() }</span><span>+ longueur * reglages.facteur(attributs) * (1 + k * defavorable)</span></div>
+      <div class="ligne"><span>static func enveloppeConvexe(_ points: [CGPoint]) -&gt; [CGPoint] {</span><span>while bas.count &gt;= 2, croix(bas[bas.count - 2], bas[bas.count - 1], q) &lt;= 0 { bas.removeLast() }</span><span>let distance = hauteur / tan(elevation * .pi / 180)</span><span>let est = -distance * sin(a)</span><span>let nord = -distance * cos(a)</span><span>let defavorable = k == 0 ? 0 : (veutLeSoleil ? 1 - soleil : soleil)</span><span>static func enveloppeConvexe(_ points: [CGPoint]) -&gt; [CGPoint] {</span><span>while bas.count &gt;= 2, croix(bas[bas.count - 2], bas[bas.count - 1], q) &lt;= 0 { bas.removeLast() }</span><span>let distance = hauteur / tan(elevation * .pi / 180)</span><span>let est = -distance * sin(a)</span><span>let nord = -distance * cos(a)</span><span>let defavorable = k == 0 ? 0 : (veutLeSoleil ? 1 - soleil : soleil)</span></div>
+    </div>
+    <div class="cadre">
+      <div class="pied">
+        <div>Egeria · <a class="lien" href="mailto:contact.egeria.app@gmail.com">contact.egeria.app@gmail.com</a></div>
+        <div class="d">
+          <a href="https://ombra-app.github.io/ombbra-blocs/aide/" target="_blank" rel="noopener">User guide (in French)</a>
+          <a href="https://ombra-app.github.io/ombbra-blocs/confidentialite.html" target="_blank" rel="noopener">Privacy (in French)</a>
+          <a href="https://www.instagram.com/egeria.appli/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="invite" id="invite" lang="fr" hidden><a href="index.html" data-fichier="index.html">Ce site existe aussi en français <span aria-hidden="true">→</span></a><button type="button" aria-label="Close">×</button></div>
+  <script src="js/scene.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
