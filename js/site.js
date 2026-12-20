@@ -25,7 +25,22 @@
     liens.classList.remove("ouvert");
     menu.setAttribute("aria-expanded", "false");
     if (defile) window.scrollTo(0, 0);
+    compteVisite(nom);
   }
+
+  // Mesure d'audience (GoatCounter, sans cookie) : une page vue par vue affichée, adresse et titre compris.
+  // Le script de GoatCounter arrive en différé : une vue montrée avant lui est comptée à son arrivée.
+  var enAttente = null;
+  function compteVisite(nom) {
+    if (!window.goatcounter) return;
+    var vue = { path: location.pathname + (nom === "accueil" ? "" : location.hash), title: document.title };
+    if (typeof window.goatcounter.count === "function") window.goatcounter.count(vue);
+    else enAttente = vue;
+  }
+  var gc = document.getElementById("goatcounter");
+  if (gc) gc.addEventListener("load", function () {
+    if (enAttente && typeof window.goatcounter.count === "function") { window.goatcounter.count(enAttente); enAttente = null; }
+  });
   window.addEventListener("hashchange", function () { montre(true); });
   montre(false);
 
