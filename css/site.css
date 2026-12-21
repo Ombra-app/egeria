@@ -356,9 +356,12 @@ body { background:
 
 .deux-saisons { display: grid; grid-template-columns: 1fr min(500px, 44%); gap: clamp(36px, 7vw, 110px); align-items: center; }
 .geste { margin-top: 30px; font-size: 13.5px; letter-spacing: .06em; color: var(--or-clair); }
-.saisons { --x: 0%; cursor: ew-resize; touch-action: pan-y; }
+.saisons { --x: 0%; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.saisons.tire { cursor: grabbing; }
+.saisons img, .saisons svg, .saisons .tag { pointer-events: none; -webkit-user-drag: none; }
 .saisons .ete { clip-path: polygon(var(--x) 0, 400% 0, calc(var(--x) + 400%) 400%); }
-.saisons input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.saisons input[type="range"] { position: absolute; left: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; margin: 0; pointer-events: none; }
+.saisons:has(input:focus-visible) { outline: 2px solid var(--or); outline-offset: 4px; }
 
 .vrai { display: grid; grid-template-columns: min(300px, 32%) 1fr; gap: clamp(36px, 8vw, 120px); align-items: center; }
 .tel.penche { width: 100%; border-radius: 38px; transform: rotate(-4deg); box-shadow: 0 0 0 1px rgba(243, 238, 228, .22), 0 60px 90px -40px rgba(0, 0, 0, .7), 0 0 120px -30px rgba(245, 190, 86, .25); }

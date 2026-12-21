@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Egeria · L'ombre à portée de pas</title>
-  <meta name="claude:search" content="Site de présentation d'Egeria, une appli de navigation à pied qui montre l'ombre des bâtiments et des arbres et calcule des trajets à l'ombre ou au soleil. Quatre pages reliées par un menu : accueil, fonctions, comment ça marche, architecture. On y fait tourner le soleil sur un quartier en fil de fer avec un curseur d'heure. Thème sombre ardoise et or. En français et en anglais.">
-  <meta name="description" content="Egeria montre l'ombre des bâtiments et des arbres, heure par heure, et vous guide à pied par les rues les plus ombragées. L'hiver, par les rues au soleil.">
+  <meta name="claude:search" content="Site de présentation d'Egeria, une appli de navigation à pied qui affiche l'ombre des bâtiments et des arbres et calcule des trajets à l'ombre ou au soleil. Quatre pages reliées par un menu : accueil, fonctions, comment ça marche, architecture. On y fait tourner le soleil sur un quartier en fil de fer avec un curseur d'heure. Thème sombre ardoise et or. En français et en anglais.">
+  <meta name="description" content="Egeria affiche l'ombre des bâtiments et des arbres heure par heure, et vous fait passer à pied par les rues les plus ombragées. L'hiver, par les rues ensoleillées.">
   <link rel="canonical" href="https://egeria-app.com/">
   <link rel="alternate" hreflang="fr" href="https://egeria-app.com/">
   <link rel="alternate" hreflang="en" href="https://egeria-app.com/en.html">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Egeria">
   <meta property="og:title" content="Egeria · L'ombre à portée de pas">
-  <meta property="og:description" content="Egeria montre l'ombre des bâtiments et des arbres, heure par heure, et vous guide à pied par les rues les plus ombragées. L'hiver, par les rues au soleil.">
+  <meta property="og:description" content="Egeria affiche l'ombre des bâtiments et des arbres heure par heure, et vous fait passer à pied par les rues les plus ombragées. L'hiver, par les rues ensoleillées.">
   <meta property="og:url" content="https://egeria-app.com/">
   <meta property="og:image" content="https://egeria-app.com/img/logo-512.png">
   <meta property="og:locale" content="fr_FR">
@@ -51,7 +51,7 @@
       <div class="cadre heros-texte">
         <p class="surtitre"><i></i>Itinéraires à pied · à l'ombre ou au soleil</p>
         <h1 class="geant"><span class="l"><span>L'ombre à portée</span></span><span class="l"><span>de pas.</span></span><span class="l craie"><span>Le soleil aussi.</span></span></h1>
-        <p class="chapo monte" style="--i:3">Le navigateur à pied qui voit l'ombre des bâtiments et des arbres, heure par heure, et vous guide par les rues les plus fraîches. L'hiver, il vous mène par les rues au soleil.</p>
+        <p class="chapo monte" style="--i:3">Egeria voit l'ombre des bâtiments et des arbres, heure par heure, et vous fait passer à pied par les rues les plus ombragées. L'hiver, elle vous emmène au soleil.</p>
         <div class="pilules monte" style="--i:4">
           <span class="pilule or">Bientôt sur l'App Store</span>
           <span class="pilule">Bientôt sur Google Play</span>
@@ -61,7 +61,7 @@
         <div class="instrument monte" style="--i:5">
           <div class="cadran"><span class="h" id="heros-heure">11 h 00</span><span class="s" id="heros-hauteur">soleil à 46° de hauteur</span></div>
           <input type="range" id="heros-curseur" min="8" max="20" step="0.05" value="8" aria-label="Heure de la journée dans la scène">
-          <p class="note-scene">Paris, un 15 juillet. Les ombres et le trajet bleu sont calculés en direct, ici, dans votre navigateur.</p>
+          <p class="note-scene">Paris, un 15 juillet. Les ombres et le trajet bleu sont calculés en direct, ici même, dans votre navigateur.</p>
         </div>
       </div>
     </div>
@@ -71,7 +71,7 @@
         <div>
           <p class="num" data-r>Toute l'année</p>
           <h2 class="grand" data-r>L'été, l'ombre.<em>L'hiver, le soleil.</em></h2>
-          <p class="texte" data-r>En été, Egeria cherche l'ombre. Réglée sur Au soleil, elle fait l'inverse : les mêmes calculs vous mènent par les rues ensoleillées.</p>
+          <p class="texte" data-r>L'été, Egeria cherche l'ombre. Réglée sur « Au soleil », elle fait l'inverse : les mêmes calculs vous font passer par les rues ensoleillées.</p>
           <p class="geste" data-r>Faites glisser la diagonale <span aria-hidden="true">↔</span></p>
         </div>
         <figure class="saisons" id="saisons" data-r>
@@ -80,7 +80,7 @@
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line id="saisons-trait" x1="0" y1="0" x2="100" y2="100" stroke="#F5BE56" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>
           <figcaption class="tag haut"><b>Été</b> · à l'ombre</figcaption>
           <span class="tag bas"><b>Hiver</b> · au soleil</span>
-          <input type="range" id="saisons-curseur" min="0" max="100" value="50" aria-label="Passer de l'hiver à l'été">
+          <input type="range" id="saisons-curseur" min="0" max="100" value="50" aria-label="Position de la diagonale entre l'été et l'hiver">
         </figure>
       </div>
     </div>
@@ -89,7 +89,7 @@
       <div class="cadre vrai avec-duo">
         <div class="duo" data-r>
           <figure><div class="tel"><img src="img/cap/trajet-plus-court.jpg" alt="Le plus court sur la carte : une ligne droite, en grande partie jaune, donc au soleil" loading="lazy"></div><figcaption><b>Le plus court</b>47 % à l'ombre</figcaption></figure>
-          <figure><div class="tel"><img src="img/cap/trajet-ombrage-max.jpg" alt="Ombragé max sur la carte : un détour presque entièrement en ardoise, donc à l'ombre" loading="lazy"></div><figcaption><b>Ombragé max</b>86 % à l'ombre</figcaption></figure>
+          <figure><div class="tel"><img src="img/cap/trajet-ombrage-max.jpg" alt="Ombragé max sur la carte : un détour presque entièrement couleur ardoise, donc à l'ombre" loading="lazy"></div><figcaption><b>Ombragé max</b>86 % à l'ombre</figcaption></figure>
         </div>
         <div>
           <p class="num" data-r>Un vrai trajet</p>
@@ -109,27 +109,27 @@
       <div class="defile" aria-hidden="true"><div class="rail"><span>France</span><span>Espagne</span><span>Autriche</span><span>Suisse</span><span>Pays-Bas</span><span>Luxembourg</span><span>Wallonie et Bruxelles</span><span>Allemagne</span><span>Japon</span><span>France</span><span>Espagne</span><span>Autriche</span><span>Suisse</span><span>Pays-Bas</span><span>Luxembourg</span><span>Wallonie et Bruxelles</span><span>Allemagne</span><span>Japon</span></div></div>
       <div class="cadre monde-texte">
         <p class="chiffre" data-r><span data-compte="119">119</span></p>
-        <p class="texte" data-r>pays et territoires couverts : la France entière, outre-mer compris, et de grandes villes du monde entier.</p>
+        <p class="texte" data-r>pays et territoires couverts : la France entière, outre-mer compris, et de grandes villes partout dans le monde.</p>
       </div>
     </div>
 
     <div class="bande">
       <nav class="cadre portes" aria-label="Découvrir">
-        <a href="#fonctions" data-r><span class="n">01</span><span class="t">Fonctions</span><span class="d">Les ombres sur la carte, trois trajets, le guidage pas à pas, les lieux utiles.</span><span class="f" aria-hidden="true">→</span></a>
-        <a href="#comment-ca-marche" data-r><span class="n">02</span><span class="t">Comment ça marche</span><span class="d">La hauteur de chaque bâtiment, la position du soleil, et un peu de géométrie.</span><span class="f" aria-hidden="true">→</span></a>
-        <a href="#architecture" data-r><span class="n">03</span><span class="t">Architecture</span><span class="d">Tout se calcule sur votre téléphone. Votre position exacte ne le quitte jamais.</span><span class="f" aria-hidden="true">→</span></a>
+        <a href="#fonctions" data-r><span class="n">01</span><span class="t">Fonctions</span><span class="d">Les ombres sur la carte, trois trajets au choix, le guidage pas à pas, les lieux utiles.</span><span class="f" aria-hidden="true">→</span></a>
+        <a href="#comment-ca-marche" data-r><span class="n">02</span><span class="t">Comment ça marche</span><span class="d">La hauteur de chaque bâtiment, la position du soleil et un peu de géométrie.</span><span class="f" aria-hidden="true">→</span></a>
+        <a href="#architecture" data-r><span class="n">03</span><span class="t">Architecture</span><span class="d">Tout est calculé sur votre téléphone. Votre position exacte n'en sort jamais.</span><span class="f" aria-hidden="true">→</span></a>
       </nav>
     </div>
 
     <div class="bande histoire2">
       <div class="cadre">
         <p class="num" data-r>L'histoire</p>
-        <blockquote class="citation" data-r>Les applications de plans savent trouver le chemin le plus court, aucune ne savait trouver le plus frais.</blockquote>
+        <blockquote class="citation" data-r>Les applis de navigation savent trouver le chemin le plus court. Aucune ne savait trouver le plus frais.</blockquote>
         <div class="recit">
           <div class="portrait" data-r><img src="img/jean-philippe.jpg" alt="Jean-Philippe, créateur d'Egeria" width="424" height="424"></div>
           <div>
             <p data-r>L'idée est née à Paris, pendant l'été 2026. En pleine chaleur, je marchais d'un quartier à l'autre en changeant de trottoir à chaque rue pour gagner un peu d'ombre, sans jamais savoir si la rue suivante serait mieux.</p>
-            <p data-r>Egeria fait exactement ça : elle montre où tombe l'ombre des bâtiments et des arbres, à l'heure que vous voulez, puis elle vous guide par les rues les plus ombragées. Et l'hiver, si vous préférez le soleil, elle fait l'inverse.</p>
+            <p data-r>C'est ce que fait Egeria : elle montre où tombe l'ombre des bâtiments et des arbres, à l'heure de votre choix, puis vous guide par les rues les plus ombragées. Et l'hiver, si vous préférez le soleil, elle fait l'inverse.</p>
             <div class="signature" data-r>Jean-Philippe<span>créateur d'Egeria</span></div>
           </div>
         </div>
@@ -153,7 +153,7 @@
       <div class="tete2">
         <p class="surtitre"><i></i>Ce que fait Egeria</p>
         <h1 class="geant"><span class="l"><span>Fonctions</span></span></h1>
-        <p class="chapo monte" style="--i:2">Huit choses qu'Egeria sait faire, montrées sur de vraies captures de l'appli.</p>
+        <p class="chapo monte" style="--i:2">Les huit grandes fonctions d'Egeria, illustrées par de vraies captures d'écran de l'appli.</p>
       </div>
     </div>
     <div class="cadre fonctions2">
@@ -161,37 +161,37 @@
         <article class="fonction ouverte" data-f="01">
           <button type="button" class="ft" aria-expanded="true" aria-controls="fd-01"><span class="n">01</span><span class="t">Les ombres sur la carte</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-01"><div class="fdi">
-            <p class="resume">L'ombre des bâtiments et des arbres, à l'heure que vous choisissez.</p>
+            <p class="resume">L'ombre des bâtiments et des arbres, à l'heure de votre choix.</p>
             <div class="caps-m deux"><div class="tel"><img src="img/cap/03-carte-1100.jpg" alt="La carte du Marais à 11 h, avec les ombres au sol" loading="lazy"></div><div class="tel"><img src="img/cap/03-carte-1730.jpg" alt="Le même quartier à 17 h 30" loading="lazy"></div></div>
-            <ul class="points"><li>Les zones grises sont les ombres au sol, les bâtiments sont dessinés par-dessus.</li><li>Faites glisser le curseur : il va du lever au coucher du soleil, et les ombres suivent aussitôt.</li><li>Pour préparer une sortie, choisissez un autre jour : le curseur suit les heures de soleil de ce jour-là.</li><li>Par temps couvert, Egeria dessine l'ombre que feraient les bâtiments et les arbres si le soleil brillait : elle ne connaît pas la météo.</li></ul>
+            <ul class="points"><li>Les zones grises représentent l'ombre au sol ; les bâtiments sont dessinés par-dessus.</li><li>Faites glisser le curseur, du lever au coucher du soleil : les ombres suivent aussitôt.</li><li>Pour préparer une sortie, choisissez une autre date : le curseur s'adapte aux heures de soleil de ce jour-là.</li><li>Egeria ne connaît pas la météo : par temps couvert, elle dessine l'ombre qu'il y aurait si le soleil brillait.</li></ul>
             <p class="sous">Capture : le Marais, le 15 juillet à 11 h, puis à 17 h 30.</p>
           </div></div>
         </article>
         <article class="fonction" data-f="02">
           <button type="button" class="ft" aria-expanded="false" aria-controls="fd-02"><span class="n">02</span><span class="t">Trois trajets</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-02"><div class="fdi">
-            <p class="resume">Le plus court, Équilibré, Ombragé max : à vous de choisir.</p>
-            <div class="caps-m deux"><div class="tel"><img src="img/cap/trajets-montparnasse.jpg" alt="Les trois trajets proposés, avec leur durée, leur distance et leur part d&#x27;ombre" loading="lazy"></div><div class="tel"><img src="img/cap/trajet-ombrage-max.jpg" alt="Le trajet Ombragé max sur la carte, en deux tons : ardoise à l&#x27;ombre, jaune au soleil" loading="lazy"></div></div>
-            <ul class="points"><li><b>Le plus court</b> : la distance la plus courte, sans tenir compte du soleil.</li><li><b>Équilibré</b> : accepte un petit détour pour gagner de l'ombre.</li><li><b>Ombragé max</b> : cherche l'ombre avant tout, quitte à marcher plus longtemps.</li><li>Pour chacun : durée, distance, part du trajet à l'ombre, montées et descentes, heure d'arrivée.</li><li>Chaque rue est calculée avec les ombres telles qu'elles seront au moment où vous y passerez.</li><li>Carte vue de loin, le trajet choisi passe en deux tons : jaune là où il est surtout au soleil, ardoise là où il est surtout à l'ombre.</li></ul>
-            <p class="sous">Capture : de la tour Montparnasse à Saint-Germain-des-Prés, le 15 juillet à 14 h : les trois trajets, puis Ombragé max sur la carte.</p>
+            <p class="resume">« Le plus court », « Équilibré » ou « Ombragé max » : à vous de choisir.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap/trajets-montparnasse.jpg" alt="Les trois trajets proposés, avec leur durée, leur distance et leur part d&#x27;ombre" loading="lazy"></div><div class="tel"><img src="img/cap/trajet-ombrage-max.jpg" alt="Le trajet Ombragé max sur la carte, en deux couleurs : ardoise à l&#x27;ombre, jaune au soleil" loading="lazy"></div></div>
+            <ul class="points"><li><b>Le plus court</b> : le chemin le plus court, sans tenir compte du soleil.</li><li><b>Équilibré</b> : accepte un petit détour pour gagner de l'ombre.</li><li><b>Ombragé max</b> : cherche l'ombre avant tout, quitte à marcher plus longtemps.</li><li>Pour chaque trajet : durée, distance, part d'ombre, montées et descentes, heure d'arrivée.</li><li>Pour chaque rue, Egeria prend l'ombre qu'il y aura au moment où vous y passerez.</li><li>En vue d'ensemble, le trajet choisi s'affiche en deux couleurs : jaune là où il est surtout au soleil, ardoise là où il est surtout à l'ombre.</li></ul>
+            <p class="sous">Capture : de la tour Montparnasse à Saint-Germain-des-Prés, le 15 juillet à 14 h : les trois trajets, puis « Ombragé max » sur la carte.</p>
           </div></div>
         </article>
         <article class="fonction" data-f="03">
           <button type="button" class="ft" aria-expanded="false" aria-controls="fd-03"><span class="n">03</span><span class="t">Au soleil</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-03"><div class="fdi">
             <p class="resume">L'hiver, Egeria cherche les rues ensoleillées.</p>
-            <div class="caps-m"><div class="tel"><img src="img/cap/trajets-au-soleil.jpg" alt="Les trois trajets en réglage Au soleil, dont Ensoleillé max" loading="lazy"></div></div>
-            <ul class="points"><li><b>À l'ombre</b> : Équilibré et Ombragé max cherchent l'ombre. C'est le réglage de l'été.</li><li><b>Au soleil</b> : ils cherchent le soleil, et Ombragé max devient Ensoleillé max. Pratique l'hiver.</li><li>Dans l'exemple, Le plus court est à 53 % au soleil. Ensoleillé max monte à 77 %, pour la même durée.</li></ul>
-            <p class="sous">Capture : de la tour Montparnasse à Saint-Germain-des-Prés, le 15 juillet à 14 h, réglage Au soleil.</p>
+            <div class="caps-m"><div class="tel"><img src="img/cap/trajets-au-soleil.jpg" alt="Les trois trajets avec le réglage Au soleil, dont Ensoleillé max" loading="lazy"></div></div>
+            <ul class="points"><li><b>À l'ombre</b> : « Équilibré » et « Ombragé max » cherchent l'ombre. C'est le réglage d'été.</li><li><b>Au soleil</b> : ils cherchent au contraire le soleil, et « Ombragé max » devient « Ensoleillé max ». Idéal en hiver.</li><li>Dans l'exemple, « Le plus court » est à 53 % au soleil. « Ensoleillé max » monte à 77 %, pour la même durée.</li></ul>
+            <p class="sous">Capture : de la tour Montparnasse à Saint-Germain-des-Prés, le 15 juillet à 14 h, avec le réglage « Au soleil ».</p>
           </div></div>
         </article>
         <article class="fonction" data-f="04">
           <button type="button" class="ft" aria-expanded="false" aria-controls="fd-04"><span class="n">04</span><span class="t">Guidage pas à pas</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-04"><div class="fdi">
-            <p class="resume">À l'écran, à la voix, téléphone verrouillé et sur l'Apple Watch.</p>
+            <p class="resume">À l'écran, à la voix, même téléphone verrouillé. Et sur l'Apple Watch, avec l'iPhone.</p>
             <div class="caps-m deux"><div class="tel"><img src="img/cap/08-guidage-4.jpg" alt="L&#x27;écran de guidage : prochaine direction, distance et part d&#x27;ombre restante" loading="lazy"></div><div class="tel montre"><img src="img/cap/09-montre-4.jpg" alt="La carte du guidage sur l&#x27;Apple Watch" loading="lazy"></div></div>
-            <ul class="points"><li>La prochaine direction en grand et sa distance, puis le temps, la distance et la part d'ombre qui restent.</li><li>Chaque direction est annoncée à 100 m puis au moment de tourner. Avec le guidage vocal, elle est lue à voix haute.</li><li>Si vous sortez du trajet, Egeria calcule un nouveau chemin depuis votre position.</li><li>Téléphone verrouillé : la prochaine direction reste affichée.</li><li>Apple Watch : la montre suit le guidage de l'iPhone et tape au poignet à chaque direction.</li><li><span class="premium">Premium</span>Le guidage sur Le plus court est inclus. Sur Équilibré et Ombragé max, il vient avec Egeria Premium.</li></ul>
-            <p class="sous">Capture : l'écran de guidage, et la carte sur l'Apple Watch.</p>
+            <ul class="points"><li>En grand, la prochaine direction et la distance qui vous en sépare ; en dessous, le temps, la distance et la part d'ombre qui restent.</li><li>Chaque changement de direction est annoncé 100 m avant, puis au moment de tourner. Avec le guidage vocal, il est aussi lu à voix haute.</li><li>Si vous vous écartez du trajet, Egeria recalcule un chemin depuis l'endroit où vous êtes.</li><li>Téléphone verrouillé, la prochaine direction reste affichée.</li><li>Apple Watch, avec l'iPhone uniquement : la montre suit le guidage du téléphone et vibre au poignet à chaque changement de direction. Elle n'est pas disponible avec Android.</li><li><span class="premium">Premium</span>Le guidage sur « Le plus court » est gratuit. Sur « Équilibré » et « Ombragé max », il fait partie d'Egeria Premium.</li></ul>
+            <p class="sous">Capture : l'écran de guidage, puis la carte sur l'Apple Watch.</p>
           </div></div>
         </article>
         <article class="fonction" data-f="05">
@@ -199,48 +199,48 @@
           <div class="fd" id="fd-05"><div class="fdi">
             <p class="resume">Toilettes, eau potable, bancs, pharmacies, cafés et dix autres catégories.</p>
             <div class="caps-m deux"><div class="tel"><img src="img/cap/lieux-choix.jpg" alt="La liste des catégories de lieux à afficher, avec un cadenas Premium sur les toilettes, l&#x27;eau potable et les bancs" loading="lazy"></div><div class="tel"><img src="img/cap/arrivee-fiche.jpg" alt="La fiche d&#x27;un restaurant : adresse, horaires, téléphone" loading="lazy"></div></div>
-            <ul class="points"><li>Quinze catégories à afficher sur la carte : toilettes, eau potable, boulangerie, épicerie, supermarché, pharmacie, banc, abri, café et bar, restaurant, musée et galerie, lieu de culte, gare et tram, ascenseur, monument.</li><li>Touchez un lieu pour voir sa fiche : nom, catégorie, distance, adresse, horaires, accès en fauteuil quand il est connu.</li><li>Deux boutons : Destination finale pour y aller, Point d'étape pour y passer en chemin.</li><li>Les lieux viennent d'OpenStreetMap, la carte collaborative. Certaines informations peuvent manquer ou dater.</li><li><span class="premium">Premium</span>Toilettes, eau potable et bancs viennent avec Egeria Premium.</li></ul>
+            <ul class="points"><li>Quinze catégories à afficher sur la carte : toilettes, eau potable, boulangerie, épicerie, supermarché, pharmacie, banc, abri, café et bar, restaurant, musée et galerie, lieu de culte, gare et tram, ascenseur, monument.</li><li>Touchez un lieu pour ouvrir sa fiche : nom, catégorie, distance, adresse, horaires et, quand elle est connue, l'accessibilité en fauteuil.</li><li>Deux boutons : « Destination finale » pour vous y rendre, « Point d'étape » pour y passer en chemin.</li><li>Les lieux proviennent d'OpenStreetMap, la carte collaborative : certaines informations peuvent manquer ou ne plus être à jour.</li><li><span class="premium">Premium</span>Toilettes, points d'eau et bancs font partie d'Egeria Premium.</li></ul>
             <p class="sous">Capture : le choix des lieux, puis la fiche d'un lieu.</p>
           </div></div>
         </article>
         <article class="fonction" data-f="06">
           <button type="button" class="ft" aria-expanded="false" aria-controls="fd-06"><span class="n">06</span><span class="t">Confort de marche</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-06"><div class="fdi">
-            <p class="resume">Sol régulier, sans escalier, fauteuil ou poussette, moins de dénivelé.</p>
-            <div class="caps-m deux"><div class="tel"><img src="img/cap/diff-reglages.jpg" alt="Les réglages du parcours" loading="lazy"></div><div class="tel"><img src="img/cap/diff-trajet.jpg" alt="Un trajet à Montmartre, avec ses passages difficiles colorés" loading="lazy"></div></div>
-            <ul class="points"><li>Quatre choix : Aucune contrainte, Sol régulier, Sans escalier ni forte pente, Fauteuil roulant ou poussette.</li><li>Les passages difficiles sont colorés sur le tracé : sol irrégulier en pointillés orange, escaliers en petits traits violets, pente forte en trait rouge.</li><li>Le moins de dénivelé : Egeria préfère un détour à plat à une côte.</li><li>Vitesse de marche : elle sert à calculer la durée du trajet et l'heure de passage dans chaque rue, donc les ombres que vous y trouverez.</li></ul>
-            <p class="sous">Capture : les réglages du parcours, et les passages difficiles colorés sur le tracé.</p>
+            <p class="resume">Sol régulier, sans escalier, fauteuil ou poussette, moins de dénivelé, vitesse de marche.</p>
+            <div class="caps-m deux"><div class="tel"><img src="img/cap/diff-reglages.jpg" alt="Les réglages du parcours" loading="lazy"></div><div class="tel"><img src="img/cap/diff-trajet.jpg" alt="Un trajet à Montmartre, avec ses passages difficiles en couleur" loading="lazy"></div></div>
+            <ul class="points"><li>Quatre réglages : « Aucune contrainte », « Sol régulier », « Sans escalier ni forte pente », « Fauteuil roulant ou poussette ».</li><li>Les passages difficiles apparaissent en couleur sur le tracé : sol irrégulier en pointillés orange, escaliers en petits traits violets, forte pente en trait rouge.</li><li>« Le moins de dénivelé » : Egeria préfère un détour à plat à une montée.</li><li>« Vitesse de marche » : elle sert à calculer la durée du trajet et l'heure à laquelle vous passerez dans chaque rue, donc l'ombre que vous y trouverez.</li><li><span class="premium">Premium</span>Le confort de marche, « Le moins de dénivelé » et la vitesse de marche font partie d'Egeria Premium.</li></ul>
+            <p class="sous">Capture : les réglages du parcours, puis les passages difficiles en couleur sur le tracé.</p>
           </div></div>
         </article>
         <article class="fonction" data-f="07">
           <button type="button" class="ft" aria-expanded="false" aria-controls="fd-07"><span class="n">07</span><span class="t">Végétation et saisons</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-07"><div class="fdi">
-            <p class="resume">Bois, haies et arbres des rues, en feuilles ou non.</p>
+            <p class="resume">Bois, haies et arbres d'alignement, avec ou sans feuilles.</p>
             <div class="caps-m deux"><div class="tel"><img src="img/cap/03-bois-juillet.jpg" alt="Le bois de Vincennes en juillet" loading="lazy"></div><div class="tel"><img src="img/cap/03-bois-janvier.jpg" alt="Le bois de Vincennes en janvier" loading="lazy"></div></div>
-            <ul class="points"><li>Les ombres des bois et des haies sont dessinées comme celles des bâtiments.</li><li>Les arbres qui perdent leurs feuilles comptent du 15 avril au 10 novembre. Le reste de l'année, leur ombre est dessinée plus pâle et n'entre pas dans le calcul des trajets.</li><li>Les conifères font de l'ombre toute l'année.</li><li>En France : bois et haies là où l'IGN (Institut national de l'information géographique et forestière) a publié son relevé laser, arbres des rues dans les villes qui les recensent, comme Paris.</li></ul>
+            <ul class="points"><li>L'ombre des bois et des haies est dessinée comme celle des bâtiments.</li><li>Les arbres qui perdent leurs feuilles sont pris en compte du 15 avril au 10 novembre. Le reste de l'année, leur ombre est dessinée plus pâle et n'entre pas dans le calcul des trajets.</li><li>Les conifères font de l'ombre toute l'année.</li><li>En France, les bois et les haies viennent du relevé laser de l'IGN (Institut national de l'information géographique et forestière), là où il est publié ; les arbres d'alignement, des villes qui les recensent, comme Paris.</li></ul>
             <p class="sous">Capture : le bois de Vincennes, le 15 juillet à 11 h, puis le 15 janvier à 13 h.</p>
           </div></div>
         </article>
         <article class="fonction" data-f="08">
           <button type="button" class="ft" aria-expanded="false" aria-controls="fd-08"><span class="n">08</span><span class="t">Zones couvertes</span><span class="plus" aria-hidden="true"></span></button>
           <div class="fd" id="fd-08"><div class="fdi">
-            <p class="resume">La France entière, et de grandes villes du monde entier.</p>
+            <p class="resume">La France entière et de grandes villes partout dans le monde.</p>
             <div class="caps-m"><div class="tel"><img src="img/cap/11-zones.jpg" alt="L&#x27;écran Zones couvertes de l&#x27;appli" loading="lazy"></div></div>
-            <ul class="points"><li>France entière, outre-mer compris, Espagne, Autriche, Suisse, Pays-Bas, Luxembourg, Wallonie et Bruxelles, une grande partie de l'Allemagne, plus de 180 communes du Japon et de grandes villes du monde entier : 119 pays et territoires en tout.</li><li>Hauteurs mesurées : relevés officiels des bâtiments. Hauteurs en partie estimées : un bâtiment sans hauteur connue prend celle de ses voisins, ses ombres sont approximatives.</li><li>Ailleurs, la carte s'affiche sans ombres ni itinéraires.</li><li><a class="lien" href="https://ombra-app.github.io/ombbra-blocs/aide/couverture.html" target="_blank" rel="noopener">Voir la carte de couverture</a></li></ul>
+            <ul class="points"><li>La France entière, outre-mer compris, l'Espagne, l'Autriche, la Suisse, les Pays-Bas, le Luxembourg, la Wallonie et Bruxelles, une grande partie de l'Allemagne, plus de 180 communes du Japon et de grandes villes du monde entier : 119 pays et territoires au total.</li><li>Hauteurs mesurées : elles viennent des relevés officiels. Hauteurs en partie estimées : un bâtiment dont la hauteur est inconnue prend celle de ses voisins, et son ombre reste approximative.</li><li>Ailleurs, la carte s'affiche sans ombres ni itinéraires.</li><li><a class="lien" href="https://ombra-app.github.io/ombbra-blocs/aide/couverture.html" target="_blank" rel="noopener">Voir la carte de couverture</a></li></ul>
             <p class="sous">Capture : la liste des zones, dans les réglages de l'appli.</p>
           </div></div>
         </article>
       </div>
-      <div class="vitrine" id="vitrine" aria-hidden="true"><div class="jeu actif deux" data-f="01"><div class="tel"><img src="img/cap/03-carte-1100.jpg" alt="La carte du Marais à 11 h, avec les ombres au sol" loading="lazy"></div><div class="tel"><img src="img/cap/03-carte-1730.jpg" alt="Le même quartier à 17 h 30" loading="lazy"></div></div><div class="jeu deux" data-f="02"><div class="tel"><img src="img/cap/trajets-montparnasse.jpg" alt="Les trois trajets proposés, avec leur durée, leur distance et leur part d&#x27;ombre" loading="lazy"></div><div class="tel"><img src="img/cap/trajet-ombrage-max.jpg" alt="Le trajet Ombragé max sur la carte, en deux tons : ardoise à l&#x27;ombre, jaune au soleil" loading="lazy"></div></div><div class="jeu" data-f="03"><div class="tel"><img src="img/cap/trajets-au-soleil.jpg" alt="Les trois trajets en réglage Au soleil, dont Ensoleillé max" loading="lazy"></div></div><div class="jeu deux" data-f="04"><div class="tel"><img src="img/cap/08-guidage-4.jpg" alt="L&#x27;écran de guidage : prochaine direction, distance et part d&#x27;ombre restante" loading="lazy"></div><div class="tel montre"><img src="img/cap/09-montre-4.jpg" alt="La carte du guidage sur l&#x27;Apple Watch" loading="lazy"></div></div><div class="jeu deux" data-f="05"><div class="tel"><img src="img/cap/lieux-choix.jpg" alt="La liste des catégories de lieux à afficher, avec un cadenas Premium sur les toilettes, l&#x27;eau potable et les bancs" loading="lazy"></div><div class="tel"><img src="img/cap/arrivee-fiche.jpg" alt="La fiche d&#x27;un restaurant : adresse, horaires, téléphone" loading="lazy"></div></div><div class="jeu deux" data-f="06"><div class="tel"><img src="img/cap/diff-reglages.jpg" alt="Les réglages du parcours" loading="lazy"></div><div class="tel"><img src="img/cap/diff-trajet.jpg" alt="Un trajet à Montmartre, avec ses passages difficiles colorés" loading="lazy"></div></div><div class="jeu deux" data-f="07"><div class="tel"><img src="img/cap/03-bois-juillet.jpg" alt="Le bois de Vincennes en juillet" loading="lazy"></div><div class="tel"><img src="img/cap/03-bois-janvier.jpg" alt="Le bois de Vincennes en janvier" loading="lazy"></div></div><div class="jeu" data-f="08"><div class="tel"><img src="img/cap/11-zones.jpg" alt="L&#x27;écran Zones couvertes de l&#x27;appli" loading="lazy"></div></div></div>
+      <div class="vitrine" id="vitrine" aria-hidden="true"><div class="jeu actif deux" data-f="01"><div class="tel"><img src="img/cap/03-carte-1100.jpg" alt="La carte du Marais à 11 h, avec les ombres au sol" loading="lazy"></div><div class="tel"><img src="img/cap/03-carte-1730.jpg" alt="Le même quartier à 17 h 30" loading="lazy"></div></div><div class="jeu deux" data-f="02"><div class="tel"><img src="img/cap/trajets-montparnasse.jpg" alt="Les trois trajets proposés, avec leur durée, leur distance et leur part d&#x27;ombre" loading="lazy"></div><div class="tel"><img src="img/cap/trajet-ombrage-max.jpg" alt="Le trajet Ombragé max sur la carte, en deux couleurs : ardoise à l&#x27;ombre, jaune au soleil" loading="lazy"></div></div><div class="jeu" data-f="03"><div class="tel"><img src="img/cap/trajets-au-soleil.jpg" alt="Les trois trajets avec le réglage Au soleil, dont Ensoleillé max" loading="lazy"></div></div><div class="jeu deux" data-f="04"><div class="tel"><img src="img/cap/08-guidage-4.jpg" alt="L&#x27;écran de guidage : prochaine direction, distance et part d&#x27;ombre restante" loading="lazy"></div><div class="tel montre"><img src="img/cap/09-montre-4.jpg" alt="La carte du guidage sur l&#x27;Apple Watch" loading="lazy"></div></div><div class="jeu deux" data-f="05"><div class="tel"><img src="img/cap/lieux-choix.jpg" alt="La liste des catégories de lieux à afficher, avec un cadenas Premium sur les toilettes, l&#x27;eau potable et les bancs" loading="lazy"></div><div class="tel"><img src="img/cap/arrivee-fiche.jpg" alt="La fiche d&#x27;un restaurant : adresse, horaires, téléphone" loading="lazy"></div></div><div class="jeu deux" data-f="06"><div class="tel"><img src="img/cap/diff-reglages.jpg" alt="Les réglages du parcours" loading="lazy"></div><div class="tel"><img src="img/cap/diff-trajet.jpg" alt="Un trajet à Montmartre, avec ses passages difficiles en couleur" loading="lazy"></div></div><div class="jeu deux" data-f="07"><div class="tel"><img src="img/cap/03-bois-juillet.jpg" alt="Le bois de Vincennes en juillet" loading="lazy"></div><div class="tel"><img src="img/cap/03-bois-janvier.jpg" alt="Le bois de Vincennes en janvier" loading="lazy"></div></div><div class="jeu" data-f="08"><div class="tel"><img src="img/cap/11-zones.jpg" alt="L&#x27;écran Zones couvertes de l&#x27;appli" loading="lazy"></div></div></div>
     </div>
     <div class="bande offre2">
       <div class="cadre">
         <p class="num" data-r>Gratuite, avec une version Premium</p>
-        <h2 class="grand" data-r>Gratuite.<em>Premium, quand vous voulez.</em></h2>
+        <h2 class="grand" data-r>Gratuite.<em>Premium, si vous le souhaitez.</em></h2>
         <div class="colonnes">
-          <div data-r><h3>Gratuit pour tout le monde</h3><p>La carte, les ombres, les trois trajets, les lieux utiles sauf les toilettes, l'eau potable et les bancs, et le guidage sur Le plus court.</p></div>
-          <div class="or" data-r><h3>Egeria Premium</h3><p>Le guidage sur Équilibré et Ombragé max, et les toilettes, l'eau potable et les bancs, sur la carte comme dans la recherche. Un seul achat, pour toujours, sans abonnement ni compte à créer.</p>
-            <p class="quand">Vous pouvez passer à Premium à tout moment, depuis l'appli.</p></div>
+          <div data-r><h3>Gratuit pour tous</h3><p>La carte et ses ombres, les trois trajets, le guidage sur « Le plus court » et les lieux utiles, hors toilettes, points d'eau et bancs.</p></div>
+          <div class="or" data-r><h3>Egeria Premium</h3><p>Le guidage sur « Équilibré » et « Ombragé max », les réglages de confort de marche (sol, escaliers, dénivelé, vitesse), et les toilettes, points d'eau et bancs, sur la carte comme dans la recherche. Un achat unique, définitif, sans abonnement ni compte à créer.</p>
+            <p class="quand">Vous pouvez passer à Premium à tout moment depuis l'appli.</p></div>
         </div>
       </div>
     </div>
@@ -249,9 +249,9 @@
   <section class="vue" data-vue="comment-ca-marche" id="vue-comment-ca-marche" data-ancre="comment-ca-marche" data-autre="how-it-works" data-titre="Comment ça marche · Egeria">
     <div class="cadre">
       <div class="tete2">
-        <p class="surtitre"><i></i>Sous le capot</p>
+        <p class="surtitre"><i></i>Les coulisses</p>
         <h1 class="geant"><span class="l"><span>Comment</span></span><span class="l"><span>ça marche</span></span></h1>
-        <p class="chapo monte" style="--i:2">Pas de magie, de la géométrie. Egeria connaît la hauteur de chaque bâtiment et la position exacte du soleil. Tout le reste se calcule sur votre téléphone, à l'instant, pour l'heure que vous choisissez.</p>
+        <p class="chapo monte" style="--i:2">Pas de magie, de la géométrie. Egeria connaît la hauteur de chaque bâtiment et la position exacte du soleil ; tout le reste est calculé sur votre téléphone, sur le moment, pour l'heure de votre choix.</p>
       </div>
     </div>
     <div class="bande">
@@ -259,7 +259,7 @@
         <div>
           <p class="num" data-r>1 · L'ombre</p>
           <h2 class="grand" data-r>Une hauteur, un soleil,<em>une ombre.</em></h2>
-          <p class="texte" data-r>Egeria connaît la hauteur de chaque bâtiment, celle des bois et des haies, et la taille des arbres des rues dans les villes qui les recensent. À partir de la position exacte du soleil, jour et heure, elle dessine l'ombre de chacun.</p>
+          <p class="texte" data-r>Egeria connaît la hauteur de chaque bâtiment, celle des bois et des haies, et la taille des arbres d'alignement dans les villes qui les recensent. Elle calcule la position du soleil pour le jour et l'heure choisis, puis dessine l'ombre de chacun.</p>
           <p class="texte" data-r>Plus le soleil est bas, plus l'ombre s'allonge : sa longueur vaut la hauteur du bâtiment divisée par la tangente de la hauteur du soleil.</p>
         </div>
         <div class="schema-ombre" data-r>
@@ -273,7 +273,7 @@
       <div class="cadre">
         <p class="num" data-r>2 · L'heure</p>
         <h2 class="grand" data-r>Le soleil tourne,<em>les ombres suivent.</em></h2>
-        <p class="texte" data-r>Faites glisser le curseur de l'heure : le soleil se déplace, et les ombres suivent aussitôt. Rien n'est préparé à l'avance, tout se calcule à l'instant.</p>
+        <p class="texte" data-r>Faites glisser le curseur de l'heure : le soleil se déplace et les ombres suivent aussitôt. Rien n'est calculé d'avance, tout se fait sur le moment.</p>
       </div>
       <div class="plateau" data-r id="plateau-ombres">
         <svg id="ombres-svg" role="img" aria-label="Un quartier dessiné en fil de fer. Le soleil suit sa course dans le ciel et les ombres des immeubles et des arbres tournent avec lui."></svg>
@@ -289,12 +289,12 @@
     <div class="bande">
       <div class="cadre">
         <p class="num" data-r>3 · Le trajet</p>
-        <h2 class="grand" data-r>Le trajet passe<em>dans l'ombre.</em></h2>
-        <p class="texte" data-r>Chaque rue reçoit un coût : sa longueur, alourdie par sa part au soleil. Egeria cherche ensuite le chemin le moins coûteux. Elle suit l'axe des rues, regarde les deux trottoirs et retient le plus ombragé : c'est vous qui choisissez votre côté.</p>
+        <h2 class="grand" data-r>Le trajet passe<em>à l'ombre.</em></h2>
+        <p class="texte" data-r>Chaque rue reçoit un coût : sa longueur, majorée selon sa part au soleil. Egeria cherche ensuite le chemin le moins coûteux. Le trajet suit l'axe des rues et tient compte du trottoir le plus ombragé : à vous de choisir votre côté.</p>
         <p class="formule2" data-r>longueur × (1 + <b>k</b> × part au soleil)</p>
         <div class="trajet2">
           <div data-r>
-            <svg id="trajet-svg" role="img" aria-label="Le même quartier avec deux trajets : le plus court traverse la place au soleil, le trajet ombragé fait le tour par les rues à l'ombre."></svg>
+            <svg id="trajet-svg" role="img" aria-label="Le même quartier avec deux trajets : le plus court traverse la place au soleil, le trajet ombragé en fait le tour par les rues à l'ombre."></svg>
             <div class="instrument large">
               <div class="cadran"><span class="h" id="trajet-heure">11 h 00</span><span class="s"><span id="trajet-hauteur">soleil à 46° de hauteur</span></span></div>
               <input type="range" id="trajet-curseur" min="8" max="20" step="0.05" value="11" aria-label="Heure de départ">
@@ -306,8 +306,8 @@
               <button type="button" data-mode="equilibre" aria-pressed="false"><span class="k">k = 1</span><span><b>Équilibré</b>Une rue au soleil compte double.</span></button>
               <button type="button" data-mode="ombre" aria-pressed="true"><span class="k">k = 4</span><span><b>Ombragé max</b>Une rue au soleil compte cinq fois.</span></button>
             </div>
-            <p class="petit" data-r>Choisissez un mode, changez l'heure : le trajet bleu se recalcule. En pointillés, le plus court, pour comparer.</p>
-            <p class="petit" data-r>Une rue de 100 m à moitié au soleil pèse 100 m, 150 m ou 300 m selon le mode.</p>
+            <p class="petit" data-r>Choisissez un mode, changez l'heure : le trajet bleu est recalculé. En pointillés, le plus court, pour comparer.</p>
+            <p class="petit" data-r>Une rue de 100 m à moitié au soleil compte pour 100 m, 150 m ou 300 m selon le mode.</p>
           </div>
         </div>
       </div>
@@ -334,10 +334,10 @@
         <p class="num" data-r>4 · En chemin</p>
         <h2 class="grand" data-r>Et pendant<em>la marche.</em></h2>
         <div class="rangs">
-          <div data-r><span class="n">01</span><h3>Les ombres à venir</h3><p>Pour une marche de 40 minutes, le soleil a le temps de tourner. Egeria calcule chaque rue avec les ombres telles qu'elles seront à votre passage.</p></div>
+          <div data-r><span class="n">01</span><h3>Les ombres à venir</h3><p>En 40 minutes de marche, le soleil a le temps de tourner. Pour chaque rue, Egeria prend l'ombre qu'il y aura à votre passage.</p></div>
           <div data-r><span class="n">02</span><h3>Toutes les deux minutes</h3><p>Egeria refait le calcul depuis l'endroit où vous êtes. Si un chemin nettement plus ombragé apparaît, elle vous le propose.</p></div>
-          <div data-r><span class="n">03</span><h3>Les arbres suivent les saisons</h3><p>Les arbres qui perdent leurs feuilles comptent du 15 avril au 10 novembre. Les conifères font de l'ombre toute l'année.</p></div>
-          <div data-r><span class="n">04</span><h3>L'hiver, l'inverse</h3><p>Réglée sur Au soleil, Egeria cherche les rues ensoleillées, et Ombragé max devient Ensoleillé max.</p></div>
+          <div data-r><span class="n">03</span><h3>Les arbres suivent les saisons</h3><p>Les arbres qui perdent leurs feuilles sont pris en compte du 15 avril au 10 novembre. Les conifères font de l'ombre toute l'année.</p></div>
+          <div data-r><span class="n">04</span><h3>L'hiver, l'inverse</h3><p>Réglée sur « Au soleil », Egeria cherche les rues ensoleillées, et « Ombragé max » devient « Ensoleillé max ».</p></div>
         </div>
       </div>
     </div>
@@ -346,27 +346,27 @@
   <section class="vue" data-vue="architecture" id="vue-architecture" data-ancre="architecture" data-autre="architecture" data-titre="Architecture · Egeria">
     <div class="cadre">
       <div class="tete2">
-        <p class="surtitre"><i></i>Ce qui tourne, et où</p>
+        <p class="surtitre"><i></i>Où se fait le calcul</p>
         <h1 class="geant"><span class="l"><span>Architecture</span></span></h1>
-        <p class="chapo monte" style="--i:2">Egeria calcule tout sur votre téléphone. Ses serveurs ne font que distribuer des fichiers : ils ne calculent rien, et votre position exacte ne leur parvient jamais.</p>
+        <p class="chapo monte" style="--i:2">Egeria calcule tout sur votre téléphone. Ses serveurs se contentent de distribuer des fichiers : ils ne calculent rien, et votre position exacte ne leur parvient jamais.</p>
       </div>
     </div>
     <div class="cadre">
       <div class="chaine" data-r>
         <div class="maillon"><span class="t">1 · Les sources</span><h3>Données ouvertes</h3><p>Hauteurs des bâtiments, bois, haies et arbres, relief, rues, chemins et lieux.</p></div>
-        <div class="maillon"><span class="t">2 · La fabrique</span><h3>Découpage en blocs</h3><p>À l'avance : chaque zone est découpée en blocs d'environ 2,2 km de côté.</p></div>
+        <div class="maillon"><span class="t">2 · La fabrique</span><h3>Découpage en blocs</h3><p>En amont, chaque zone est découpée en blocs d'environ 2,2 km de côté.</p></div>
         <div class="maillon"><span class="t">3 · Le stockage</span><h3>Des fichiers, en France</h3><p>Chez un hébergeur français, à Paris. Aucun calcul, aucun compte.</p></div>
-        <div class="maillon tel3"><span class="t">4 · Votre téléphone</span><h3>Tout le calcul</h3><p>Position du soleil, ombres, les trois trajets, guidage et recalculs. Les blocs sont gardés en cache.</p></div>
+        <div class="maillon tel3"><span class="t">4 · Votre téléphone</span><h3>Tout le calcul</h3><p>Position du soleil, ombres, les trois trajets, guidage et recalculs. Les blocs téléchargés y sont conservés.</p></div>
       </div>
-      <p class="echange2" data-r><span>Le téléphone demande les blocs de la zone regardée.</span><span>Le stockage répond par des fichiers. Rien d'autre ne circule.</span></p>
+      <p class="echange2" data-r><span>Le téléphone demande les blocs de la zone affichée.</span><span>Le stockage renvoie les fichiers. Rien d'autre ne circule.</span></p>
     </div>
     <div class="bande">
       <div class="cadre">
         <h2 class="grand tres" data-r>Votre position exacte<em>ne quitte jamais le téléphone.</em></h2>
         <div class="rangs trois-col">
-          <div data-r><span class="n">01</span><h3>Le calcul sur le téléphone</h3><p>Les ombres et les itinéraires ne dépendent d'aucun serveur de calcul. Rien n'est préparé à l'avance : tout se calcule à l'instant, pour l'heure que vous choisissez.</p></div>
-          <div data-r><span class="n">02</span><h3>Les cartes par petits morceaux</h3><p>Quand vous regardez un quartier, Egeria télécharge seulement ce quartier, puis le garde sur le téléphone.</p></div>
-          <div data-r><span class="n">03</span><h3>Sans réseau, là où vous êtes passé</h3><p>Un endroit déjà visité fonctionne ensuite sans réseau. Il faut du réseau pour découvrir un quartier, pas pour y revenir.</p></div>
+          <div data-r><span class="n">01</span><h3>Le calcul sur le téléphone</h3><p>Les ombres et les itinéraires ne dépendent d'aucun serveur de calcul. Rien n'est calculé d'avance : tout se fait sur le moment, pour l'heure de votre choix.</p></div>
+          <div data-r><span class="n">02</span><h3>Les cartes par morceaux</h3><p>Quand vous affichez un quartier, Egeria ne télécharge que celui-ci, puis le conserve sur le téléphone.</p></div>
+          <div data-r><span class="n">03</span><h3>Sans réseau, là où vous êtes déjà passé</h3><p>Un quartier déjà affiché reste ensuite utilisable sans réseau. Le réseau sert à découvrir un quartier, pas à y revenir.</p></div>
         </div>
       </div>
     </div>
@@ -374,10 +374,10 @@
       <div class="cadre">
         <p class="num" data-r>Confidentialité</p>
         <h2 class="grand" data-r>Ce qui passe<em>par Internet.</em></h2>
-        <p class="texte" data-r>Dans l'appli : pas de compte, pas d'inscription, pas de publicité, pas d'outil de mesure d'audience. Voici tout ce qui sort du téléphone. Le détail est dans la <a class="lien" href="https://ombra-app.github.io/ombbra-blocs/confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.</p>
+        <p class="texte" data-r>Dans l'appli, ni compte, ni inscription, ni publicité, ni mesure d'audience. Voici tout ce qui sort du téléphone ; le détail figure dans la <a class="lien" href="https://ombra-app.github.io/ombbra-blocs/confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.</p>
         <div class="sorties2">
-          <div data-r><h3>Le nom des blocs de carte de la zone regardée</h3><p>Un hébergeur français, à Paris. Comme pour toute page web, il voit l'adresse IP de la connexion et le nom du fichier demandé. Egeria n'y ajoute aucun identifiant.</p></div>
-          <div data-r><h3>Le texte d'une recherche d'adresse</h3><p>Sur iPhone, le service de cartes d'Apple, intégré au téléphone. Sur Android, le service de l'IGN, avec la région regardée arrondie à environ deux kilomètres.</p></div>
+          <div data-r><h3>Le nom des blocs de carte de la zone affichée</h3><p>Un hébergeur français, à Paris. Comme pour n'importe quelle page web, il voit l'adresse IP de la connexion et le nom du fichier demandé. Egeria n'y ajoute aucun identifiant.</p></div>
+          <div data-r><h3>Le texte d'une recherche d'adresse</h3><p>Sur iPhone, le service de cartes d'Apple, intégré au téléphone. Sur Android, le service de l'IGN, avec la zone affichée arrondie à environ deux kilomètres.</p></div>
           <div data-r><h3>Le fond de carte</h3><p>Sur iPhone, Plans d'Apple. Sur Android, OpenFreeMap, qui voit la zone demandée.</p></div>
           <div class="rien" data-r><h3>Votre position exacte, vos trajets, vos adresses enregistrées</h3><p>Personne. Ils restent sur le téléphone.</p></div>
         </div>
@@ -390,8 +390,8 @@
         <div class="chiffres">
           <div data-r><p class="c"><span data-compte="119">119</span></p><p>pays et territoires couverts, dont la France entière, outre-mer compris.</p><small>Liste de l'appli du 8 novembre 2026</small></div>
           <div data-r><p class="c"><span data-compte="284352">284 352</span></p><p>blocs pour les bâtiments, les rues et les lieux de la France métropolitaine : 5,80 Go.</p><small>Fabriqués le 11 octobre 2026</small></div>
-          <div data-r><p class="c"><span data-compte="101072">101 072</span></p><p>blocs pour la végétation de la France métropolitaine, bois, forêts et haies : 8,08 Go.</p><small>Fabriqués les 18 et 19 octobre 2026</small></div>
-          <div data-r><p class="c">0,005°</p><p>d'écart au plus sur la direction du soleil, comparée à la bibliothèque de référence pvlib ; 0,25° sur sa hauteur, au ras de l'horizon.</p><small>Vérifié heure par heure sur trois journées</small></div>
+          <div data-r><p class="c"><span data-compte="101072">101 072</span></p><p>blocs de végétation (bois, forêts et haies) pour la France métropolitaine : 8,08 Go.</p><small>Fabriqués les 18 et 19 octobre 2026</small></div>
+          <div data-r><p class="c">0,005°</p><p>d'écart au maximum sur la direction du soleil par rapport à pvlib, la bibliothèque de référence ; 0,25° sur sa hauteur, au ras de l'horizon.</p><small>Vérifié heure par heure sur trois journées</small></div>
         </div>
       </div>
     </div>
@@ -399,7 +399,7 @@
       <div class="cadre">
         <p class="num" data-r>Données ouvertes</p>
         <h2 class="grand" data-r>D'où viennent<em>les données.</em></h2>
-        <p class="texte" data-r>Egeria repose sur des données publiques, publiées sous licence ouverte par ceux qui les produisent.</p>
+        <p class="texte" data-r>Egeria s'appuie sur des données publiques, diffusées sous licence ouverte par les organismes qui les produisent.</p>
         <div class="sources2" data-r>
           <div class="src2"><h3>Bâtiments</h3><table><tr><td>France, outre-mer compris</td><td>IGN, BD TOPO</td></tr><tr><td>Espagne</td><td>Dirección General del Catastro, cadastres de Bizkaia, Gipuzkoa, Álava et Navarre</td></tr><tr><td>Portugal</td><td>Direção-Geral do Território, relevé laser</td></tr><tr><td>Allemagne</td><td>Services de géodonnées des Länder</td></tr><tr><td>Autriche</td><td>BEV, Bundesamt für Eich- und Vermessungswesen</td></tr><tr><td>Suisse et Liechtenstein</td><td>Office fédéral de topographie swisstopo</td></tr><tr><td>Belgique</td><td>Service public de Wallonie ; paradigm.brussels, UrbIS</td></tr><tr><td>Pays-Bas</td><td>3DBAG, TU Delft et 3DGI</td></tr><tr><td>Luxembourg</td><td>Administration du cadastre et de la topographie</td></tr><tr><td>États-Unis</td><td>Données ouvertes de Philadelphie, San Francisco, New York et Washington</td></tr><tr><td>Japon</td><td>PROJECT PLATEAU ; Pacific Spatial Solutions</td></tr><tr><td>Australie</td><td>City of Melbourne</td></tr><tr><td>Ailleurs</td><td>Overture Maps Foundation</td></tr></table></div>
           <div class="pile">
@@ -426,7 +426,7 @@
     </div>
     <div class="cadre">
       <div class="pied">
-        <div>Egeria · <a class="lien" href="mailto:contact.egeria.app@gmail.com">contact.egeria.app@gmail.com</a><span class="mesure">Ce site compte ses visites avec <a class="lien" href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">GoatCounter</a>, sans cookie et sans vous identifier.</span></div>
+        <div>Egeria · <a class="lien" href="mailto:contact.egeria.app@gmail.com">contact.egeria.app@gmail.com</a><span class="mesure">Ce site mesure sa fréquentation avec <a class="lien" href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">GoatCounter</a>, sans cookie et sans vous identifier.</span></div>
         <div class="d">
           <a href="https://ombra-app.github.io/ombbra-blocs/aide/" target="_blank" rel="noopener">Notice</a>
           <a href="https://ombra-app.github.io/ombbra-blocs/confidentialite.html" target="_blank" rel="noopener">Confidentialité</a>

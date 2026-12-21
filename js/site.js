@@ -129,23 +129,45 @@
     setTimeout(function () { if (!vus) document.querySelectorAll("[data-r]").forEach(function (el) { el.classList.add("vu"); }); }, 3000);
   }
 
-  // ------------------------------------------------------------ été et hiver : la diagonale se déplace
+  // ------------------------------------------------------------ été et hiver : on tire la diagonale, elle suit le doigt
+  // x : position du trait, en % de la largeur. Le trait va de (x, 0) à (x + 100, 100) : 0 d'un coin à l'autre,
+  // -100 tout en été, 100 tout en hiver. L'été est la partie au-dessus du trait.
   var saisons = document.getElementById("saisons"), sc = document.getElementById("saisons-curseur"), trait = document.getElementById("saisons-trait");
-  function diagonale(v) {
-    var x = (50 - v) * 2;                                    // 50 : d'un coin à l'autre
+  var xTrait = 0, prise = null, anim = null;
+  function diagonale(x) {
+    x = Math.max(-100, Math.min(100, x)); xTrait = x;
     saisons.style.setProperty("--x", x + "%");
     trait.setAttribute("x1", x); trait.setAttribute("x2", x + 100);
+    sc.value = Math.round(50 + x / 2);
   }
-  sc.addEventListener("input", function () { diagonale(+sc.value); });
+  function surTrait(e, doigt) {                              // le décalage du trait qui passe par le pointeur
+    var r = saisons.getBoundingClientRect();                 // au doigt, seul le geste horizontal compte : le vertical fait défiler la page
+    return 100 * (e.clientX - r.left) / r.width - (doigt ? 0 : 100 * (e.clientY - r.top) / r.height);
+  }
+  saisons.addEventListener("pointerdown", function (e) {
+    if (e.button) return;
+    if (anim) { cancelAnimationFrame(anim); anim = null; }
+    var doigt = e.pointerType === "touch";
+    prise = { id: e.pointerId, doigt: doigt, x0: xTrait, p0: surTrait(e, doigt) };   // on tire : le trait se déplace comme le doigt, sans sauter
+    saisons.classList.add("tire");
+    try { saisons.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  saisons.addEventListener("pointermove", function (e) {
+    if (prise && e.pointerId === prise.id) diagonale(prise.x0 + surTrait(e, prise.doigt) - prise.p0);
+  });
+  ["pointerup", "pointercancel", "lostpointercapture"].forEach(function (t) {
+    saisons.addEventListener(t, function () { prise = null; saisons.classList.remove("tire"); });
+  });
+  sc.addEventListener("input", function () { diagonale((+sc.value - 50) * 2); });   // au clavier : flèche droite, le trait va à droite
   function balaie() {                                        // un seul passage, de l'hiver vers l'été
     var debut = null;
     function pas(ts) {
       if (debut === null) debut = ts;
       var p = Math.min(1, (ts - debut) / 1600), q = 1 - Math.pow(1 - p, 3);
-      sc.value = 12 + (50 - 12) * q; diagonale(+sc.value);
-      if (p < 1) requestAnimationFrame(pas);
+      diagonale(76 * (1 - q));
+      anim = p < 1 ? requestAnimationFrame(pas) : null;
     }
-    requestAnimationFrame(pas);
+    anim = requestAnimationFrame(pas);
   }
 
   // ------------------------------------------------------------ ouverture : le soleil se lève, puis la journée s'écoule
